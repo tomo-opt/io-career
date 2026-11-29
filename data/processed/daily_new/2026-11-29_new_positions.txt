@@ -1,0 +1,156 @@
+[Organization] United Nations Secretariat
+[Position] Asso Protection Off (Child protection)
+[Location] AMMAN
+[Deadline] 2026-12-13
+[Link] https://careers.un.org/job-openings?job-id=288324
+--------------------------------------------------
+[Organization] UNDP
+[Position] Administrative and Common Premises Associate [Open to Internal and External Applicants]
+[Location] Nuku'Alofa, Tonga
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38320;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Unpaid Internship - AI and Smart Sustainable Cities Communications Intern, Geneva, Switzerland
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1795894563233
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1795867364148
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1795867371813
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Closing tomorrow: International Engagement Manager CFG - Centre for Future Generations Remote Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1245206
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Communications Officer (IP2) ICMPD - International Centre for Migration Policy Development Valletta IP2, International Professional 2 - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250587
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Chauffeur IFRC - International Federation of Red Cross and Red Crescent Societies Bangui Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250581
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Officer, Engagement, Communication, and Analysis IFRC - International Federation of Red Cross and Red Crescent Societies Budapest C1
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250580
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Officer, DREF Capacity Strengthening Anticipatory Action IFRC - International Federation of Red Cross and Red Crescent Societies Nairobi Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250579
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Officier Finance IFRC - International Federation of Red Cross and Red Crescent Societies Bangui Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250578
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Associate Scientist (Agronomist) CIP - International Potato Center Agra Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250577
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Youth Education Specialist IRC - International Rescue Committee Tucson Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250575
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: CON 2026/39 - Local Consultant to design and conduct an assessment of local inter-employability, labour market matching and inter-municipal labour mobility. IOM - International Organization for Migration Albania UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250574
+--------------------------------------------------
+[Organization] Impactpool
+[Position] International Consultant – Primary Health Care (PHC) Financing WHO - World Health Organization Remote | Barcelona B
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250571
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Deputy Director, Capacity Development and Implementation Bureau ICAO - International Civil Aviation Organization Montreal D-1, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250569
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Regional Director ICAO - International Civil Aviation Organization Bangkok D-1, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250568
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Security Analysis and Operations Intern UNDP - United Nations Development Programme Panamá IN
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250567
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Associate Director, Cost-effectiveness Funder Analysis IRC - International Rescue Committee Remote | United States Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250563
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Manager, Major Giving Southwest IRC - International Rescue Committee Remote | United States Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250562
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Survivors of Torture Caseworker IRC - International Rescue Committee Remote | New York City Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250561
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Associate Director, Cost-effectiveness Funder Engagement IRC - International Rescue Committee New York City Executive
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250560
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Political Affairs Officer SCAD - The Security Council Affairs Division New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250559
+--------------------------------------------------
+[Organization] Impactpool
+[Position] LIAISON OFFICER UNVMC - United Nations Verification Mission in Colombia Barrancabermeja P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250556
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Chief of Section, Humanitarian Affairs UN OCHA - Office for the Coordination of Humanitarian Affairs New York City P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250554
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] CONSORTIUM MANAGER (National & International)
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4240408/consortium-manager-national-international
+--------------------------------------------------
