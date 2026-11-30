@@ -1,0 +1,306 @@
+[Organization] United Nations Secretariat
+[Position] TVET Instructor (Commercial)
+[Location] FO Syria
+[Deadline] 2026-12-13
+[Link] https://careers.un.org/job-openings?job-id=288716
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Vocational Education Assistant
+[Location] FO Syria
+[Deadline] 2026-12-13
+[Link] https://careers.un.org/job-openings?job-id=288466
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Technical Instructor-Graphic Design
+[Location] FO Syria
+[Deadline] 2026-12-13
+[Link] https://careers.un.org/job-openings?job-id=288647
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] TVET Instructor (Commercial)
+[Location] FO Syria
+[Deadline] 2026-12-13
+[Link] https://careers.un.org/job-openings?job-id=288467
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Site Engineer
+[Location] HEBRON
+[Deadline] 2026-12-14
+[Link] https://careers.un.org/job-openings?job-id=289093
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Associate Projects Officer
+[Location] FO Syria
+[Deadline] 2026-12-14
+[Link] https://careers.un.org/job-openings?job-id=289352
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Site Engineer
+[Location] RAMALLAH
+[Deadline] 2026-12-14
+[Link] https://careers.un.org/job-openings?job-id=289088
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] STAFF ASSISTANT
+[Location] BANGKOK
+[Deadline] 2026-12-15
+[Link] https://careers.un.org/job-openings?job-id=288556
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Chief Field Education Programme
+[Location] GAZA
+[Deadline] 2026-12-15
+[Link] https://careers.un.org/job-openings?job-id=289089
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SENIOR STAFF ASSISTANT
+[Location] BANGKOK
+[Deadline] 2026-12-15
+[Link] https://careers.un.org/job-openings?job-id=287488
+--------------------------------------------------
+[Organization] UNDP
+[Position] Communications Intern (Nationals only)
+[Location] Ulan Bator, Mongolia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38342;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Finance Associate [Open to internal and external applicants]
+[Location] Ashkhabad, Turkmenistan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38343;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-14-26 Agency UNDP Location Ashkhabad, Turkmenistan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Communications Intern (Nationals only) Post level IN Apply by Dec-13-26 Agency UNDP Location Ulan Bator, Mongolia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38342
+--------------------------------------------------
+[Organization] WFP
+[Position] VA058-2026 Site Maintenance Assistant (SC3) Qamishli (Readvertised)
+[Location] Al Qamishli, Syria, The Arab Republic O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Al-Qamishli-Syria-The-Arab-Republic-O/VA058-2026-Site-Maintenance-Assistant--SC3--Qamishli--Readvertised-_JR128870
+--------------------------------------------------
+[Organization] WFP
+[Position] Consultant Programme Policy (Desk Officer)
+[Location] Cairo, Egypt, Republic of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Cairo-Egypt-Republic-of/Consultant-Programme-Policy--Desk-Officer-_JR128865
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Admin/Travel Assistant, G4, FTA, Port-au-Prince, Haiti
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/admintravel-assistant-g4-fta-port-au-prince-haiti-0
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Programme Finance Associate, GS6, FTA, Kingston, Jamaica
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/programme-finance-associate-gs6-fta-kingston-jamaica
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Administrative Associate, Lesotho Country Office, G6
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/administrative-associate-lesotho-country-office-g6
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Regional Communications Advisor, P-5, LACRO, Panama City, Panama
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/regional-communications-advisor-p-5-lacro-panama-city-panama
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Regional Resource Mobilization and Strategic Partnerships Technical Adviser, P5, FTA, LACRO, Panama City
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/regional-resource-mobilization-and-strategic-partnerships-technical-adviser-p5-fta-lacro
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internal Control Associate (Quetta)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796025698017
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Communications Intern (Nationals only), Ulaanbaatar
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796025642997
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern | CPCD Office of the Director | Digital Business Analysis, User Experience and Interface Design
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796018452159
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Communications Officer (F/M) — bilingual English/French — international cultural heritage NGO — Paris area ICOMOS Charenton-le-Pont Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250643
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Development of a Comprehensive Records, and Information Management and Archives Governance Framework under the Business Process Reengineering Initiative (BPR for RIM) OPEC Fund for International Development Home Based - May require travel | Vienna Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250642
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Associate Officer Proposal Development Enhancement UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Rome BG08
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250639
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National Consultant - Finance Business Partnering Team IRRI - International Rice Research Institute Philippines Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250638
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National Consultant - Partners and Subawards IRRI - International Rice Research Institute Los Baños Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250637
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Manager IUCN - International Union for Conservation of Nature Phnom Penh P2
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250636
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Assistant IUCN - International Union for Conservation of Nature Kathmandu A1 - International Professional - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250635
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Officer IUCN - International Union for Conservation of Nature Kathmandu P1
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250634
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Associate IUCN - International Union for Conservation of Nature Kathmandu A3 - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250633
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Research Technician-Research Technician ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics Patancheru | Hyderabad Research Technician
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250630
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: OFFICIER(E) NUTRITION IRC - International Rescue Committee Kalemie Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250628
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Grants Coordinator IRC - International Rescue Committee Remote | Florida | Atlanta Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250627
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern | CPCD Office of the Director | Digital Business Analysis, User Experience and Interface Design UNDGACM - United Nations Department for General Assembly and Conference Management New York City I-1
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250623
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: International Agricultural expert (SSA) OSCE - Organization for Security and Co-operation in Europe Bishkek | Batken No grade
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250620
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Implementation Officer - International Trade Centre SPC - Pacific Community Port Moresby | Port-Vila band 9
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250618
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Call for CVs: Immigration and Border Management Expert Roster IOM - International Organization for Migration UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250617
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Protection Officer - Assisted Voluntary Return (AVR) (P) IOM - International Organization for Migration Caracas P-2, International Professional - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250616
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Photographer/Videographer IOM - International Organization for Migration Honiara UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250615
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Budget and Financial Compliance Officer (P) IOM - International Organization for Migration Bunia P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250614
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Human Resources Officer (P) - Expedited Recruitment IOM - International Organization for Migration Kinshasa P-2, International Professional - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250613
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Reintegration Assistant IOM - International Organization for Migration Banjul GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250612
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Policy and Legal Officer (parental leave cover) (P) IOM - International Organization for Migration Geneva | Valencia P-2, International Professional - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250611
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Junior Administrative Assistant IOM - International Organization for Migration Seoul UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250610
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Support Officer (Migration Health) (P) IOM - International Organization for Migration Kinshasa P-2, International Professional - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250609
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Monitoring and Analysis Officer-FO West Bank -Fixed Term -For internal and external candidates -Grade UNRWA - United Nations Relief and Works Agency for Palestinian Refugees West Bank Grade 14
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1250608
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] Senior International Policy Expert ( Digital & Green Economy )
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4240477/senior-international-policy-expert-digital-green-economy
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] Project Implementation Officer – International Trade Centre
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4240427/project-implementation-officer-international-trade-centre
+--------------------------------------------------
