@@ -1,0 +1,330 @@
+[Organization] United Nations Secretariat
+[Position] ASSOCIATE LEGAL OFFICER
+[Location] PORT-AU-PRINCE
+[Deadline] 2026-12-17
+[Link] https://careers.un.org/job-openings?job-id=289237
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Support and Applications Administrator
+[Location] BERN
+[Deadline] 2027-01-12
+[Link] https://careers.un.org/job-openings?job-id=289236
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SALES AND MARKETING ASSISTANT
+[Location] VIENNA
+[Deadline] 2027-01-02
+[Link] https://careers.un.org/job-openings?job-id=259036
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] CHIEF OF SECTION, ECONOMIC AFFAIRS
+[Location] ADDIS ABABA
+[Deadline] 2027-01-01
+[Link] https://careers.un.org/job-openings?job-id=289117
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] AUDITOR
+[Location] NEW YORK
+[Deadline] 2027-01-17
+[Link] https://careers.un.org/job-openings?job-id=286559
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] FINANCE AND BUDGET ASSISTANT
+[Location] TRIPOLI (LIBYA)
+[Deadline] 2026-12-09
+[Link] https://careers.un.org/job-openings?job-id=289495
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SUPPLY ASSISTANT
+[Location] ABYEI
+[Deadline] 2026-12-09
+[Link] https://careers.un.org/job-openings?job-id=289609
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SUPPLY ASSISTANT
+[Location] ABYEI
+[Deadline] 2026-12-09
+[Link] https://careers.un.org/job-openings?job-id=289597
+--------------------------------------------------
+[Organization] UNDP
+[Position] UN House Associate (Nationals Only, Open to Internal & External Applicants)
+[Location] Bishkek, Kyrgyzstan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38389;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Coordinator [Open to internal and external applicants]
+[Location] Myanmar
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38396;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Finance Analyst/Head of Finance Unit [Open to internal and external applicants] Post level P2 Apply by Dec-11-26 Agency UNDP Location Papua New Guinea
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38372
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title UN House Associate (Nationals Only, Open to Internal & External Applicants) Post level NPSA-6 Apply by Dec-9-26 Agency UNDP Location Bishkek, Kyrgyzstan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38389
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Coordinator [Open to internal and external applicants] Post level IPSA-10 Apply by Dec-9-26 Agency UNDP Location Myanmar
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38396
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Investment Analyst, IPSA 9, Apia, Samoa (UNCDF) - [Open to internal and external applicants] Post level IPSA-9 Apply by Dec-9-26 Agency UNCDF Location Apia, Samoa
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37171
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Field Clerk - Magpet, Cotabato [Open to internal and external applicants] Post level NPSA-3 Apply by Dec-16-26 Agency UNDP Location Philippines
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38390
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Procurement and Contract Administration Associate (Part-time 70%) [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-9-26 Agency UNDP Location Yerevan, Armenia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38377
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Human Resources Associate (Re-advertisement) [Open to internal and external applicants] Post level G7 Apply by Dec-16-26 Agency UNDP Location Suva, Fiji
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38153
+--------------------------------------------------
+[Organization] WFP
+[Position] Business Support Assistant (Aviation) SC4 | Kinshasa | DR Congo
+[Location] Kinshasa, Congo, The Dem. Rep.Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Kinshasa-Congo-The-Dem-RepOf/Business-Support-Assistant--Aviation--SC4---Kinshasa---DR-Congo_JR128720-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Field Associate – Anticipatory Action & Disaster Preparedness
+[Location] Kigoma, Tanzania, The United Rep.
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Kigoma-Tanzania-The-United-Rep/Field-Associate---Anticipatory-Action---Disaster-Preparedness_JR128967-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Aviation Officer NOA
+[Location] Aden, Yemen, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Aden-Yemen-The-Republic-Of/Aviation-Officer-NOA_JR128949
+--------------------------------------------------
+[Organization] WFP
+[Position] Senior Programme Associate (Food Security and Market Analysis) – VAM (G7)
+[Location] Dakar, Senegal, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dakar-Senegal-The-Republic-Of/Senior-Programme-Associate--Food-Security-and-Market-Analysis----VAM--G7-_JR128930
+--------------------------------------------------
+[Organization] WFP
+[Position] Business Support Assistant (EPR)
+[Location] Manila, Philippines, The Rep.Of Th
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Manila-Philippines-The-RepOf-Th/Business-Support-Assistant_JR128903
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Space Planner & Contracts Analyst, Facilities and Administrative Services Branch (FASB), Division for Management Services (DMS), New York, P-2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/space-planner-contracts-analyst-facilities-and-administrative-services-branch-fasb-division
+--------------------------------------------------
+[Organization] UNOPS
+[Position] Administration Associate
+[Location] 
+[Deadline] 
+[Link] https://careers.unops.org/careersmarketplace/JobDetail/Administration-Associate-Executive-Support-to-the-Director/5411
+--------------------------------------------------
+[Organization] UNOPS
+[Position] Advisor, Programme Management
+[Location] 
+[Deadline] 
+[Link] https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Programme-Management/5288
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern - Political Affairs, Information Integrity Unit
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796241649350
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] 2027 Regional DRR Platform coordination support Intern
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796241647119
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796234451099
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Policy and Partnership Building - Intern, Brussels
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796234449535
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Information Management Intern: Data and Artificial intelligence (AI), Bangkok
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796234447666
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: International Consultant-Immunization Strengthening WHO - World Health Organization Cairo Senior
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251078
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Regional Staff Counsellor WHO - World Health Organization Copenhagen P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251076
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Technical Officer WHO - World Health Organization Bonn P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251075
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Traineeships in Banking Supervision - Legal profile ECB - European Central Bank Frankfurt Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251063
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Traineeships in Banking Supervision - Data profile ECB - European Central Bank Frankfurt Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251062
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Traineeships in Banking Supervision - Systems profile ECB - European Central Bank Frankfurt Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251061
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Traineeships in Banking Supervision - Generalist profile ECB - European Central Bank Frankfurt Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251060
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Finance and Budget Officer UN DOS - United Nations Department of Operational Support New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251054
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: SVN MX005-2026 Asociado de Operaciones RVA IOM - International Organization for Migration GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251050
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: SVN MX004-2026 Asistente de Operaciones RVA (Parental Leave Coverage) IOM - International Organization for Migration GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251049
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Chief of Policy Branch UN OCHA - Office for the Coordination of Humanitarian Affairs New York City D-1, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251048
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National consultant for Mozambique’s National Export Promotion Strategy ITC - International Trade Centre Remote | Maputo CON
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251044
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Chief of Party
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52435-bangui-central-african-republic-world-vision-international-chief-of-party
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Staff Assistant, G5
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52434-bangkok-thailand-un-office-for-the-coordination-of-humanitarian-affairs-staff-assistant-g5
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Workday Integrations and Security Analyst
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52433-pakistan-international-rescue-committee-workday-integrations-and-security-analyst
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Enterprise Reporter
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52432-washington-dc-state-affairs-enterprise-reporter
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Advocacy Coordinator
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52431-remote-new-york-women-cross-dmz-advocacy-coordinator
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Clinical Care Coordinator
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52430-washington-dc-catholic-charities-archdiocese-of-clinical-care-coordinator
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Researcher (Chinese/English fluency) - Remote
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52429-covina-california-global-energy-monitor-researcher-chinese-english-fluency-remote
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Mid-Level OSINT Policy & Governance Specialist
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52428-reston-virginia-bae-systems-inc-mid-level-osint-policy-governance-specialist
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] EU Public Policy Communications Intern
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52427-brussels-belgium-political-intelligence-eu-public-policy-communications-intern
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Lecturer/Assistant Teaching Professor of Political Science
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52426-university-park-pennsylvania-penn-state-lecturer-assistant-teaching-professor-of-political-science
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Religious Freedom Analyst, Senior
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52425-washington-dc-cayuse-holdings-religious-freedom-analyst-senior
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Winter 2027 Volunteer Opportunities: Empower Immigrants through English Education!
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52424-washington-dc-english-center-winter-2027-volunteer-opportunities-empower-immigrants-through-education
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] TalTech Liaison Officer
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52423-brussels-belgium-eurotech-universities-alliance-taltech-liaison-officer
+--------------------------------------------------
