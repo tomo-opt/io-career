@@ -1,0 +1,312 @@
+[Organization] United Nations Secretariat
+[Position] TRAVEL ASSISTANT
+[Location] NEW YORK
+[Deadline] 2026-12-19
+[Link] https://careers.un.org/job-openings?job-id=288693
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] TRAVEL ASSISTANT
+[Location] NEW YORK
+[Deadline] 2026-12-19
+[Link] https://careers.un.org/job-openings?job-id=289449
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Associate Programme Management Officer
+[Location] KYIV
+[Deadline] 2026-12-11
+[Link] https://careers.un.org/job-openings?job-id=288692
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] INFORMATION ANALYST, POLITICAL AFFAIRS
+[Location] GENEVA
+[Deadline] 2026-12-19
+[Link] https://careers.un.org/job-openings?job-id=288601
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Programme Management Assistant
+[Location] GENEVA
+[Deadline] 2026-12-19
+[Link] https://careers.un.org/job-openings?job-id=289009
+--------------------------------------------------
+[Organization] UN Careers Portal
+[Position] LEGAL OFFICER
+[Location] NAIROBI
+[Deadline] 2027-01-16
+[Link] https://careers.un.org/job-openings?job-id=285451
+--------------------------------------------------
+[Organization] UNDP
+[Position] Communications and Innovation Intern
+[Location] Beijing, China
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38432;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Programme Specialist [Open to internal and external applicants]
+[Location] Dushanbe, Tajikistan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38435;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Associate (Climate Change and DRM) [Open to internal and external applicants]
+[Location] Bishkek, Kyrgyzstan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38424;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Procurement and Contract Administration Associate (Part-time 70%) [Open to internal and external applicants]
+[Location] Yerevan, Armenia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38377;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Associate (Climate Change and DRM) [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-11-26 Agency UNDP Location Bishkek, Kyrgyzstan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38424
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Programme Specialist [Open to internal and external applicants] Post level NOC Apply by Dec-18-26 Agency UNDP Location Dushanbe, Tajikistan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38435
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-11-26 Agency UNDP Location Brasilia, Brazil
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38436
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Associado(a) Técnico(a) - Sistema Penal (2 vagas) (Office Based) - [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-11-26 Agency UNDP Location Brasilia, Brazil
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38437
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Communications and Innovation Intern Post level IN Apply by Dec-20-26 Agency UNDP Location Beijing, China
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38432
+--------------------------------------------------
+[Organization] WFP
+[Position] Human Resources Associate SC-6 | Gaza, Palestine
+[Location] Gaza, West Bank & Gaza
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Gaza-West-Bank--Gaza/Human-Resources-Associate-SC-6---Gaza--Palestine_JR128904-2
+--------------------------------------------------
+[Organization] WFP
+[Position] Supply Chain Officer (Planning & Optimization Specialist) - CST I - Islamabad
+[Location] Islamabad, Pakistan, The Islamic Rep.
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Islamabad-Pakistan-The-Islamic-Rep/Supply-Chain-Officer--Planning---Optimization-Specialist----CST-I---Islamabad_JR128900
+--------------------------------------------------
+[Organization] WFP
+[Position] IT Operations Assistant G5,  Dushanbe
+[Location] Dushanbe, Tajikistan, Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dushanbe-Tajikistan-Republic-Of/IT-Operations-Assistant-G5---Dushanbe_JR128823-2
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: International Legal Expert
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-international-legal-expert
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: National Legal Expert
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-national-legal-expert
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Re-advertisement: Gender Based Violence Information Management Officer, P3-FTA Port…
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/re-advertisement-gender-based-violence-information-management-officer-p3-fta-port-sudan-sudan
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Director of Internal Market Division, Brussels
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796446899811
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International consultant to support implementation and scale-up of HIV pre-exposure prophylaxis (PrEP) in Ukraine, Ukraine
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796446902884
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Technology Team Lead (801446) ICRC - International Committee of the Red Cross Philippines Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251298
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Principal Programme Assistant IMO - International Maritime Organization UK G.7
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1248618
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Unit Head, Programme Budget, Resources Management and Evaluation WHO - World Health Organization Istanbul P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251737
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: International consultant to support implementation and scale-up of HIV pre-exposure prophylaxis (PrEP) in Ukraine WHO - World Health Organization Kyiv | Lviv | Odessa C
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251736
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Technical Officer WHO - World Health Organization Bonn P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251735
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Officer WTO - World Trade Organization Geneva Grade 7 - Professional Staff - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251734
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: IT Solutions Analyst WTO - World Trade Organization Geneva Grade 7 - Professional Staff - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251733
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Protection Associate Technical Support to the MJPS UNV - United Nations Volunteers Brasília | São Paulo | Rio Grande Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251723
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: MX007- 2026 Consultoría Individual de Servicios de asesoramiento respecto a Soluciones Duraderas, Planificación Comunitaria y Evidencia sobre Desplazamiento Interno en Oaxaca IOM - International Organization for Migration Oaxaca UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251720
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: MX008-2026 Consultoría Individual de apoyo operativo y técnico para los procesos de generación de evidencia comunitaria, análisis territorial, planificación comunitaria y validación de planes locales de soluciones duraderas en Oaxaca IOM - International Organization for Migration Oaxaca UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251719
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: VN-US10-2026-093 Senior Operations Assistant (Field Support, Airport) IOM - International Organization for Migration Chicago GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251718
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: CHIEF OF BRANCH, HUMAN RIGHTS UN OHCHR - Office of the High Commissioner for Human Rights Geneva D-1, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251713
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Donor Relations & Resource Mobilization Advisor, Division for External Relations, P-5, New York UNFPA - United Nations Population Fund New York City P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251712
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: HEAD OF RESIDENT COORDINATOR OFFICE UN RCO - United Nations Resident Coordinator's Office Thimphu P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251707
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INFORMATION SYSTEMS OFFICER UNJSPF - United Nations Joint Staff Pension Fund New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251704
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director, Kroll Economics
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52457-new-york-kroll-director-economics
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Chief Operating Officer
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52456-kampala-uganda-raising-the-village-chief-operating-officer
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] IT Support Internship
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52455-copenhagen-denmark-danish-refugee-council-drc-it-support-internship
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Postdoctoral Fellow in International Relations
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52454-geneva-new-york-hobart-and-william-smith-colleges-postdoctoral-fellow-in-international-relations
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Funding and Programme Coordination Manager
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52453-khartoum-sudan-forafrika-funding-and-programme-coordination-manager
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Chief Of Party - Global Fund Project
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52452-central-african-republic-world-vision-chief-of-party-global-fund-project
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Hub Editor, Japan
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52451-tokyo-japan-reuters-hub-editor
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Bureau Chief, South Latin America
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52450-bogota-colombia-reuters-bureau-chief-south-latin-america
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Media Intelligence Analyst
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52449-remote-italy-meliore-foundation-media-intelligence-analyst
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Internship - EU Public Affairs - Technology
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52448-brussels-belgium-burson-internship-eu-public-affairs-technology
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Political Science Adjunct Lecturer
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52447-philadelphia-pennsylvania-holy-family-university-political-science-adjunct-lecturer
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Night Editor, Politics
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52446-new-york-the-times-night-editor-politics
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Program Operations Associate, Nutrition
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52445-london-united-kingdom-results-for-development-r4d-program-operations-associate-nutrition
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Operations Associate
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52444-new-york-interfaith-center-on-corporate-responsibility-operations-associate
+--------------------------------------------------
