@@ -1,0 +1,90 @@
+[Organization] UNDP
+[Position] Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants]
+[Location] Brasilia, Brazil
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38436;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Associado(a) Técnico(a) - Sistema Penal (2 vagas) (Office Based) - [Open to internal and external applicants]
+[Location] Brasilia, Brazil
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38437;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: MRC Senior Counsellor (M2) ICMPD - International Centre for Migration Policy Development Lahore M2
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251750
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Supply Chain Associate IOM - International Organization for Migration Cox's Bazaar GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251749
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Advisor, Water at Heart and Disaster Management IFRC - International Federation of Red Cross and Red Crescent Societies Khartoum Consultant, Not Applicable
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251748
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Medical Officer (Ebola Treatment Centre) IFRC - International Federation of Red Cross and Red Crescent Societies Bunia D2
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251747
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Unit Head, Programme Budget, Resources Management and Evaluation WHO - World Health Organization Istanbul P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251737
+--------------------------------------------------
+[Organization] Impactpool
+[Position] International consultant to support implementation and scale-up of HIV pre-exposure prophylaxis (PrEP) in Ukraine WHO - World Health Organization Kyiv | Lviv | Odessa C
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251736
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Technical Officer WHO - World Health Organization Bonn P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251735
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Programme Officer WTO - World Trade Organization Geneva Grade 7 - Professional Staff - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251734
+--------------------------------------------------
+[Organization] Impactpool
+[Position] IT Solutions Analyst WTO - World Trade Organization Geneva Grade 7 - Professional Staff - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251733
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Protection Associate Technical Support to the MJPS UNV - United Nations Volunteers Brasília | São Paulo | Rio Grande Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251723
+--------------------------------------------------
+[Organization] Impactpool
+[Position] MX007- 2026 Consultoría Individual de Servicios de asesoramiento respecto a Soluciones Duraderas, Planificación Comunitaria y Evidencia sobre Desplazamiento Interno en Oaxaca IOM - International Organization for Migration Oaxaca UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251720
+--------------------------------------------------
+[Organization] Impactpool
+[Position] MX008-2026 Consultoría Individual de apoyo operativo y técnico para los procesos de generación de evidencia comunitaria, análisis territorial, planificación comunitaria y validación de planes locales de soluciones duraderas en Oaxaca IOM - International Organization for Migration Oaxaca UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251719
+--------------------------------------------------
+[Organization] Impactpool
+[Position] VN-US10-2026-093 Senior Operations Assistant (Field Support, Airport) IOM - International Organization for Migration Chicago GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251718
+--------------------------------------------------
