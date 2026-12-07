@@ -1,0 +1,246 @@
+[Organization] United Nations Secretariat
+[Position] MOVEMENT CONTROL OFFICER
+[Location] NEW YORK
+[Deadline] 2026-12-14
+[Link] https://careers.un.org/job-openings?job-id=289719
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Chief Environment Division
+[Location] HQ Amman
+[Deadline] 2026-12-21
+[Link] https://careers.un.org/job-openings?job-id=289874
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Telecommunications/ Network Engineer
+[Location] AMMAN
+[Deadline] 2026-12-21
+[Link] https://careers.un.org/job-openings?job-id=289491
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Field Security Radio Operator
+[Location] JALALABAD
+[Deadline] 2026-12-22
+[Link] https://careers.un.org/job-openings?job-id=289873
+--------------------------------------------------
+[Organization] UNDP
+[Position] Renewable Energy Analyst [Open to Internal and External Applicants]
+[Location] Ulan Bator, Mongolia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38459;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project IT Assistant (Open to internal & external applicants) Re-advertised
+[Location] Suva, Fiji
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37728;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Land Use and Spatial Planning Analyst [Open to internal and external applicants]
+[Location] Ulan Bator, Mongolia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38458;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project IT Assistant (Open to internal & external applicants) Re-advertised Post level NPSA-5 Apply by Dec-21-26 Agency UNDP Location Suva, Fiji
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37728
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Land Use and Spatial Planning Analyst [Open to internal and external applicants] Post level NPSA-8 Apply by Dec-21-26 Agency UNDP Location Ulan Bator, Mongolia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38458
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Renewable Energy Analyst [Open to Internal and External Applicants] Post level NPSA-8 Apply by Dec-21-26 Agency UNDP Location Ulan Bator, Mongolia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38459
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (ENACT Scale-up)
+[Location] New Delhi, India, Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/New-Delhi-India-Republic-Of/Programme-Policy-Officer--ENACT-Scale-up-_JR129066-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Logistics Officer CST I Renk
+[Location] Renk, Sudan, Republic of South
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Renk-Sudan-Republic-of-South/Logistics-Officer-CST-I-Renk_JR129052
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Programme Specialist, Demographic Dividend, Programme Liaison Branch, Programme Division (PD), New York, United States, P-4
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/programme-specialist-demographic-dividend-programme-liaison-branch-programme-division-pd-new
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Coordinador local SSR estado La Guaira
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/coordinador-local-ssr-estado-la-guaira
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Re-advertisement UNFPA Egypt CO - National Consultancy - Demographic resilience…
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/re-advertisement-unfpa-egypt-co-national-consultancy-demographic-resilience-reviews-and
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Re-advertisement: UNFPA Egypt CO - National Consultancy Climate Country Landscape…
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/re-advertisement-unfpa-egypt-co-national-consultancy-climate-country-landscape-analysis-egypt
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Land Use and Spatial Planning Analyst [Open to internal and external applicants], Ulaanbaatar
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796637641466
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Expedited: Human Resources Intern, Juba
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796637639542
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Renewable Energy Analyst [Open to Internal and External Applicants], Ulaanbaatar
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796630444180
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Chief Environment Division (for internal and external candidates), 20
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796623249535
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Governing Bodies Secretariat
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624436125
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Intergovernmental Oceanographic Commission
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624437132
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: All Sectors/Bureaus, Paris
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624437832
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Communications and Public Engagement, Paris
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624438572
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Culture Sector
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624439254
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Digital Business Solutions
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624439952
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Education Sector
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624440661
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Bureau Of Human Resources Management, Paris
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624443083
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERNSHIP: Communication and Information Sector, Paris
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1796624443986
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Administrative Intern UN RCO - United Nations Resident Coordinator's Office Beijing Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251805
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Human Resources Associate IOM - International Organization for Migration Chuuk | Pohnpei GS-7, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251795
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Media and Communications Associate IOM - International Organization for Migration Vientiane GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251794
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: CON 2026 069 | Migration Governance and Coordination Mechanism IOM - International Organization for Migration Zamboanga UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251793
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: CON 2026 068 | Shelter and Social Infrastructure Consultant (Field Engineering) IOM - International Organization for Migration Marawi UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251792
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Bilateral Labour Migration Agreements (BLMA) Toolkit Development Consultant IOM - International Organization for Migration Harare UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251791
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Finance Assistant IOM - International Organization for Migration Junior
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251790
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Advisor to the Executive Office (P) IOM - International Organization for Migration Geneva P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251789
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Livelihoods Project Associate IOM - International Organization for Migration Cox's Bazaar GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251788
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Risk Management Specialist ADB - Asian Development Bank Manila TI-1, Technical International 1 - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251787
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Student Assistant Creative Accelerator Deutsche Welthungerhilfe Remote | Bonn Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1251785
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] Archival Research Internship
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4241544/archival-research-internship
+--------------------------------------------------
