@@ -1,6 +1,6 @@
 {
-  "last_update_bj": "2026-12-09 22:39:15",
-  "count": 13402,
+  "last_update_bj": "2026-12-11 00:44:22",
+  "count": 13438,
   "errors": [
     "adb_jobs: all source URLs failed (HTTP request failed: https://www.adb.org/work-with-us/careers (403 Client Error: Forbidden for url: https://www.adb.org/work-with-us/careers))"
   ]
