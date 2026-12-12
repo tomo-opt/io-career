@@ -1,0 +1,138 @@
+[Organization] United Nations Secretariat
+[Position] RATIONS ASSISTANT
+[Location] PORT-AU-PRINCE
+[Deadline] 2026-12-18
+[Link] https://careers.un.org/job-openings?job-id=290060
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] FIXED ASSET MANAGEMENT OFFICER
+[Location] NAQOURA
+[Deadline] 2026-12-27
+[Link] https://careers.un.org/job-openings?job-id=290208
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Associate Cyber Security Officer
+[Location] NEW YORK
+[Deadline] 2026-12-21
+[Link] https://careers.un.org/job-openings?job-id=290329
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Manager (Digitalization of Land Services) (Office-Based) (Open to internal and external candidates)
+[Location] Port of Spain, Trinidad and Tobago
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38538;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] Inter-American Development Bank
+[Position] IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay (Asuncion, PY)
+[Location] 
+[Deadline] 
+[Link] https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/1458058100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship–Financial Control, Pension Operations and Analytics, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797052109556
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship in the WTO Procurement Section, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797052111767
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797052112229
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797052112704
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Information Officer UNV - United Nations Volunteers Panama Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1252845
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Associate Project Officer (Clean and Healthy Ocean Global Integrated Program, IOC) UNESCO - United Nations Educational, Scientific and Cultural Organization Paris P-2, International Professional - Internationally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1252818
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director of Operations
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52507-santiago-chile-european-southern-observatory-director-of-operations
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Internships (EU Projects, Research, Policy, Communications)
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52506-brussels-belgium-openforum-europe-internships-eu-projects-research-policy-communications
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Education and Employment Specialist
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52505-washington-dc-samu-first-response-education-and-employment-specialist
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Knowledge Management, Learning and Capacity Development Specialist
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52504-kenya-corus-international-knowledge-management-learning-and-capacity-development-specialist
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director of Development
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52503-remote-dc-jesuit-volunteer-corps-director-of-development
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Policy & Government Affairs Specialist
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52502-washington-dc-zeno-power-policy-government-affairs-specialist
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Policy Development, Competition
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52501-new-york-anthropic-policy-development-competition
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] 2027 Summer Internship Program
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52500-new-york-ford-foundation-2027-summer-internship-program
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Senior Advisor MEAL (Community-Based Data Collection Systems and Tools)
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52499-oslo-norway-norwegian-people-s-aid-senior-advisor-meal-community-based-data-collection-systems-and-tools
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Associate Dean, Faculty of Social Sciences
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52498-phnom-penh-cambodia-american-university-of-associate-dean-faculty-social-sciences
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] The Allbritton Journalism Institute Fellowship
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52497-washington-dc-the-allbritton-journalism-institute-fellowship
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Bush Fellow for Economic Warfare
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52496-usafa-colorado-united-states-air-force-academy-bush-fellow-for-economic-warfare
+--------------------------------------------------
