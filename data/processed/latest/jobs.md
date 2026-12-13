@@ -1,28 +1,22 @@
 | org_name | job_title | job_type | location | deadline | job_url | is_new_today |
 |---|---|---|---|---|---|---|
-| Globaljobs | 2027 Summer Internship Program | Internship |  |  | https://www.globaljobs.org/jobs/52500-new-york-ford-foundation-2027-summer-internship-program | True |
-| Globaljobs | Associate Dean, Faculty of Social Sciences | Early Career |  |  | https://www.globaljobs.org/jobs/52498-phnom-penh-cambodia-american-university-of-associate-dean-faculty-social-sciences | True |
-| Globaljobs | Bush Fellow for Economic Warfare | Early Career |  |  | https://www.globaljobs.org/jobs/52496-usafa-colorado-united-states-air-force-academy-bush-fellow-for-economic-warfare | True |
-| Globaljobs | Director of Development | Early Career |  |  | https://www.globaljobs.org/jobs/52503-remote-dc-jesuit-volunteer-corps-director-of-development | True |
-| Globaljobs | Director of Operations | Early Career |  |  | https://www.globaljobs.org/jobs/52507-santiago-chile-european-southern-observatory-director-of-operations | True |
-| Globaljobs | Education and Employment Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52505-washington-dc-samu-first-response-education-and-employment-specialist | True |
-| Globaljobs | Internships (EU Projects, Research, Policy, Communications) | Internship |  |  | https://www.globaljobs.org/jobs/52506-brussels-belgium-openforum-europe-internships-eu-projects-research-policy-communications | True |
-| Globaljobs | Knowledge Management, Learning and Capacity Development Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52504-kenya-corus-international-knowledge-management-learning-and-capacity-development-specialist | True |
-| Globaljobs | Policy & Government Affairs Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52502-washington-dc-zeno-power-policy-government-affairs-specialist | True |
-| Globaljobs | Policy Development, Competition | Early Career |  |  | https://www.globaljobs.org/jobs/52501-new-york-anthropic-policy-development-competition | True |
-| Globaljobs | Senior Advisor MEAL (Community-Based Data Collection Systems and Tools) | Early Career |  |  | https://www.globaljobs.org/jobs/52499-oslo-norway-norwegian-people-s-aid-senior-advisor-meal-community-based-data-collection-systems-and-tools | True |
-| Globaljobs | The Allbritton Journalism Institute Fellowship | Early Career |  |  | https://www.globaljobs.org/jobs/52497-washington-dc-the-allbritton-journalism-institute-fellowship | True |
-| Impactpool | New job: Associate Project Officer (Clean and Healthy Ocean Global Integrated Program, IOC) UNESCO - United Nations Educational, Scientific and Cultural Organization Paris P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1252818 | True |
-| Impactpool | New job: Information Officer UNV - United Nations Volunteers Panama Internship | Internship |  |  | https://www.impactpool.org/jobs/1252845 | True |
-| Inter-American Development Bank | IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay (Asuncion, PY) | Internship |  |  | https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/1458058100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | True |
-| UNDP | Project Manager (Digitalization of Land Services) (Office-Based) (Open to internal and external candidates) | Internship | Port of Spain, Trinidad and Tobago | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38538;pCalledFrom=FUSESHELL | True |
-| United Nations Secretariat | Associate Cyber Security Officer | Early Career | NEW YORK | 2026-12-21 | https://careers.un.org/job-openings?job-id=290329 | True |
-| United Nations Secretariat | FIXED ASSET MANAGEMENT OFFICER | Early Career | NAQOURA | 2026-12-27 | https://careers.un.org/job-openings?job-id=290208 | True |
-| United Nations Secretariat | RATIONS ASSISTANT | Early Career | PORT-AU-PRINCE | 2026-12-18 | https://careers.un.org/job-openings?job-id=290060 | True |
-| UNJobs Aggregator (HTML) | Intern, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052112704 | True |
-| UNJobs Aggregator (HTML) | Internship in the WTO Procurement Section, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052111767 | True |
-| UNJobs Aggregator (HTML) | Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052112229 | True |
-| UNJobs Aggregator (HTML) | Internship–Financial Control, Pension Operations and Analytics, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052109556 | True |
+| Impactpool | Information Officer UNV - United Nations Volunteers Panama Internship | Internship |  |  | https://www.impactpool.org/jobs/1252845 | True |
+| Impactpool | New job: Administration / Human Resources Assistant IFRC - International Federation of Red Cross and Red Crescent Societies Kyiv National Staff | Internship |  |  | https://www.impactpool.org/jobs/1252860 | True |
+| Impactpool | New job: Consultant, Health Security and Community Resilience - Programme Management Support IFRC - International Federation of Red Cross and Red Crescent Societies Remote | Multiple locations Consultant, Not Applicable | Internship |  |  | https://www.impactpool.org/jobs/1252858 | True |
+| Impactpool | New job: Research Associate – Socio-Ecological Systems Integration CIP - International Potato Center Lima | San Martín N-26-49 | Internship |  |  | https://www.impactpool.org/jobs/1252856 | True |
+| Impactpool | New job: Senior Manager, Grants Portfolio Management Gavi, Vaccine Alliance Geneva CS4 - Career Step 4 - Professional - Both internationally and locally recruited position - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1252857 | True |
+| Impactpool | New job: Specialist, Health Programme IFRC - International Federation of Red Cross and Red Crescent Societies Kabul National Staff | Internship |  |  | https://www.impactpool.org/jobs/1252859 | True |
+| ReliefWeb Aggregator | Learning and Development Intern | Internship |  |  | https://reliefweb.int/job/4242451/learning-and-development-intern | True |
+| ReliefWeb Aggregator | Rwanda Agricultural Soil Junior Scientist (Fixed-Term) | Early Career |  |  | https://reliefweb.int/job/4242450/rwanda-agricultural-soil-junior-scientist-fixed-term | True |
+| UN Women | Job Title Project Analyst -BIOFIN [Open to internal and external applicants] Post level NPSA-8 Apply by Dec-20-26 Agency UNDP Location Djibouti, Djibouti | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38089 | True |
+| UNFPA | Admin Facility Associate, G6-FTA Khartoum,Sudan | Early Career |  |  | https://www.unfpa.org/jobs/admin-facility-associate-g6-fta-khartoumsudan | True |
+| United Nations Secretariat | Field Programme Support Officer | Early Career | FO Syria | 2027-01-03 | https://careers.un.org/job-openings?job-id=289879 | True |
+| United Nations Secretariat | HEAD OF OFFICE, POLITICAL AFFAIRS | Early Career | KANDAHAR | 2026-12-20 | https://careers.un.org/job-openings?job-id=290167 | True |
+| United Nations Secretariat | SPECIAL ASSISTANT, POLITICAL AFFAIRS | Early Career | KABUL | 2026-12-20 | https://careers.un.org/job-openings?job-id=290095 | True |
+| UNJobs Aggregator (HTML) | Project Analyst -BIOFIN [Open to internal and external applicants], Djibouti | Internship |  |  | https://unjobs.org/vacancies/1797163242308 | True |
+| UNJobs Aggregator (HTML) | PSP Fundraising Intern (Donor Care & Development), Kuala Lumpur | Internship |  |  | https://unjobs.org/vacancies/1797138263013 | True |
+| UNJobs Aggregator (HTML) | Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant | Internship |  |  | https://unjobs.org/vacancies/1797138123585 | True |
+| WFP | Human Resources Associate, G6, Dhaka | Early Career | Dhaka, Bangladesh, The People's R |  | https://wd3.myworkdaysite.com/job/Dhaka-Bangladesh-The-Peoples-R/Human-Resources-Associate--G6--Dhaka_JR129049-2 | True |
 | African Development Bank | Internship Programme | Internship |  |  | https://afdb.jobs2web.com/en/careers/internship-programme | False |
 | African Development Bank | Internship programme | Internship |  |  | https://afdb.jobs2web.com/en/careers/internship-programme | False |
 | African Development Bank | Young Professionals Program | Young Professionals |  |  | https://afdb.jobs2web.com/en/about-us/careers/young-professionals-program-ypp | False |
@@ -91,6 +85,7 @@
 | Globaljobs | 2027 Gaius Charles Bolin Dissertation and Post-MFA Fellowship: Political Science | Early Career |  |  | https://www.globaljobs.org/jobs/51704-williamstown-massachusetts-williams-college-2027-gaius-charles-bolin-dissertation-and-post-mfa-fellowship-political-science | False |
 | Globaljobs | 2027 Political Science Department Director | Early Career |  |  | https://www.globaljobs.org/jobs/52171-wenzhou-china-kean-university-2027-political-science-department-director | False |
 | Globaljobs | 2027 Summer Intern, AI Engineer (Hybrid) | Internship |  |  | https://www.globaljobs.org/jobs/52314-reston-dc-icf-2027-summer-intern-ai-engineer-hybrid | False |
+| Globaljobs | 2027 Summer Internship Program | Internship |  |  | https://www.globaljobs.org/jobs/52500-new-york-ford-foundation-2027-summer-internship-program | False |
 | Globaljobs | 2027-2029 Mickey Leland International Hunger Fellowship | Internship |  |  | https://www.globaljobs.org/jobs/52490-washington-dc-congressional-hunger-center-2027-2029-mickey-leland-international-fellowship | False |
 | Globaljobs | 38 North Emerging Scholars Fellowship Program 2026 | Early Career |  |  | https://www.globaljobs.org/jobs/50472-washington-dc-stimson-center-38-north-emerging-scholars-fellowship-program-2026 | False |
 | Globaljobs | [Berlin Business Office] Regional Director | Early Career |  |  | https://www.globaljobs.org/jobs/52256-new-york-german-american-chamber-of-commerce-inc-gacc-berlin-business-office-regional-director | False |
@@ -309,6 +304,7 @@
 | Globaljobs | Associate | Early Career |  |  | https://www.globaljobs.org/jobs/50676-new-york-vianova-associate | False |
 | Globaljobs | Associate & Senior Associate, West and North Africa | Early Career |  |  | https://www.globaljobs.org/jobs/51667-rabat-morocco-or-dakar-senegal-idinsight-associate-senior-west-and-north-africa | False |
 | Globaljobs | Associate Consultant | Early Career |  |  | https://www.globaljobs.org/jobs/51053-annapolis-maryland-crisis24-associate-consultant | False |
+| Globaljobs | Associate Dean, Faculty of Social Sciences | Early Career |  |  | https://www.globaljobs.org/jobs/52498-phnom-penh-cambodia-american-university-of-associate-dean-faculty-social-sciences | False |
 | Globaljobs | Associate Director - Global Operations | Early Career |  |  | https://www.globaljobs.org/jobs/50197-stanford-california-seed-associate-director-global-operations | False |
 | Globaljobs | Associate Director - Programmes [Education], Madhya Pradesh | Early Career |  |  | https://www.globaljobs.org/jobs/51556-bhopal-madhya-pradesh-india-ground-zero-associate-director-programmes-education | False |
 | Globaljobs | Associate Director of Development | Early Career |  |  | https://www.globaljobs.org/jobs/50856-new-york-kennedy-human-rights-center-associate-director-of-development | False |
@@ -378,6 +374,7 @@
 | Globaljobs | Brussels Bureau Chief (French-speaking) | Early Career |  |  | https://www.globaljobs.org/jobs/50984-brussels-belgium-news-tank-academic-bureau-chief-french-speaking | False |
 | Globaljobs | Budget Analyst | Early Career |  |  | https://www.globaljobs.org/jobs/51594-washington-dc-u-s-epa-office-of-inspector-general-budget-analyst | False |
 | Globaljobs | Bureau Chief, South Latin America | Early Career |  |  | https://www.globaljobs.org/jobs/52450-bogota-colombia-reuters-bureau-chief-south-latin-america | False |
+| Globaljobs | Bush Fellow for Economic Warfare | Early Career |  |  | https://www.globaljobs.org/jobs/52496-usafa-colorado-united-states-air-force-academy-bush-fellow-for-economic-warfare | False |
 | Globaljobs | Business Development & Operations Analyst | Early Career |  |  | https://www.globaljobs.org/jobs/52238-washington-dc-mce-social-capital-business-development-operations-analyst | False |
 | Globaljobs | Business Development & Operations Analyst | Early Career |  |  | https://www.globaljobs.org/jobs/52215-washington-dc-mce-social-capital-business-development-operations-analyst | False |
 | Globaljobs | Business Development and Capital Partnerships Manager | Early Career |  |  | https://www.globaljobs.org/jobs/50251-south-africa-forafrika-business-development-and-capital-partnerships-manager | False |
@@ -703,6 +700,7 @@
 | Globaljobs | Director of Country Expansion | Early Career |  |  | https://www.globaljobs.org/jobs/50971-abuja-nigeria-lafiya-director-of-country-expansion | False |
 | Globaljobs | Director of Criminal Legal Litigation | Early Career |  |  | https://www.globaljobs.org/jobs/51049-new-york-kennedy-human-rights-center-director-of-criminal-legal-litigation | False |
 | Globaljobs | Director of Cultural Programming and Engagement | Early Career |  |  | https://www.globaljobs.org/jobs/50867-new-york-razom-for-ukraine-director-of-cultural-programming-and-engagement | False |
+| Globaljobs | Director of Development | Early Career |  |  | https://www.globaljobs.org/jobs/52503-remote-dc-jesuit-volunteer-corps-director-of-development | False |
 | Globaljobs | Director of Development | Early Career |  |  | https://www.globaljobs.org/jobs/51512-new-york-elton-john-aids-foundation-director-of-development | False |
 | Globaljobs | Director of Development | Early Career |  |  | https://www.globaljobs.org/jobs/50060-washington-dc-insperity-client-director-of-development | False |
 | Globaljobs | Director of Donor Support Operations | Early Career |  |  | https://www.globaljobs.org/jobs/51082-remote-dc-heifer-international-director-of-donor-support-operations | False |
@@ -728,6 +726,7 @@
 | Globaljobs | Director of International Research | Internship |  |  | https://www.globaljobs.org/jobs/50858-north-sydney-nsw-australia-the-institute-for-economics-and-peace-director-of-international-research | False |
 | Globaljobs | Director of International Research | Internship |  |  | https://www.globaljobs.org/jobs/50783-north-sydney-australia-the-institute-for-economics-and-peace-director-of-international-research | False |
 | Globaljobs | Director of Marketing | Early Career |  |  | https://www.globaljobs.org/jobs/51412-alexandria-virginia-islamic-relief-usa-director-of-marketing | False |
+| Globaljobs | Director of Operations | Early Career |  |  | https://www.globaljobs.org/jobs/52507-santiago-chile-european-southern-observatory-director-of-operations | False |
 | Globaljobs | Director of Operations and Grants Management | Early Career |  |  | https://www.globaljobs.org/jobs/52135-new-york-city-treehouse-family-foundation-director-of-operations-and-grants-management | False |
 | Globaljobs | Director of Partnerships & Engagement | Early Career |  |  | https://www.globaljobs.org/jobs/52402-washington-dc-solidarity-center-director-of-partnerships-engagement | False |
 | Globaljobs | Director of Partnerships (Singapore) | Early Career |  |  | https://www.globaljobs.org/jobs/50128-singapore-onesky-for-all-children-director-of-partnerships | False |
@@ -825,6 +824,7 @@
 | Globaljobs | Editorial Internship | Internship |  |  | https://www.globaljobs.org/jobs/50340-dc-washington-national-peace-corps-association-editorial-internship | False |
 | Globaljobs | Editorial Manager | Early Career |  |  | https://www.globaljobs.org/jobs/51900-new-york-human-rights-foundation-editorial-manager | False |
 | Globaljobs | Editorial Producer | Early Career |  |  | https://www.globaljobs.org/jobs/52309-arlington-virginia-weta-editorial-producer | False |
+| Globaljobs | Education and Employment Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52505-washington-dc-samu-first-response-education-and-employment-specialist | False |
 | Globaljobs | Education and Protection Program Coordinator | Early Career |  |  | https://www.globaljobs.org/jobs/50574-damascus-syrian-arab-republic-international-association-for-relief-and-development-onsur-education-protection-program-coordinator | False |
 | Globaljobs | Education Manager, Academy of Rescue & Conservation | Early Career |  |  | https://www.globaljobs.org/jobs/51809-amsterdam-netherlands-academy-of-rescue-and-conservation-arc-ifaw-education-manager | False |
 | Globaljobs | Education Specialist (Emergencies), P-4, TA, 364 Days | Early Career |  |  | https://www.globaljobs.org/jobs/51298-geneva-switzerland-unicef-education-specialist-emergencies-p-4-ta-364-days | False |
@@ -1330,6 +1330,7 @@
 | Globaljobs | Internship: Legal Office | Internship |  |  | https://www.globaljobs.org/jobs/49969-the-hague-netherlands-international-criminal-court-icc-internship-legal-office | False |
 | Globaljobs | Internship: Media and Communications (Hybrid) | Internship |  |  | https://www.globaljobs.org/jobs/51085-bangkok-thailand-united-nations-economic-and-social-commission-for-asia-the-pacific-unescap-internship-media-communications-hybrid | False |
 | Globaljobs | Internship: Social and Human Sciences | Internship |  |  | https://www.globaljobs.org/jobs/50761-paris-france-unesco-internship-social-and-human-sciences | False |
+| Globaljobs | Internships (EU Projects, Research, Policy, Communications) | Internship |  |  | https://www.globaljobs.org/jobs/52506-brussels-belgium-openforum-europe-internships-eu-projects-research-policy-communications | False |
 | Globaljobs | Investigations Editor | Early Career |  |  | https://www.globaljobs.org/jobs/52247-el-segundo-california-los-angeles-times-investigations-editor | False |
 | Globaljobs | Investigative Reporting Fellow | Early Career |  |  | https://www.globaljobs.org/jobs/52412-milwaukee-wisconsin-o-brien-fellowship-in-public-service-journalism-at-marquette-university-investigative-reporting-fellow | False |
 | Globaljobs | IPS Grow Workforce Lead North | Early Career |  |  | https://www.globaljobs.org/jobs/51495-remote-united-kingdom-social-finance-ips-grow-workforce-lead-north | False |
@@ -1357,6 +1358,7 @@
 | Globaljobs | Kenya Country Lead -Border Security Programme | Early Career |  |  | https://www.globaljobs.org/jobs/51502-kenya-mercy-corps-country-lead-border-security-programme | False |
 | Globaljobs | Knowledge and Impact Manager | Early Career |  |  | https://www.globaljobs.org/jobs/51317-new-york-mayors-migration-council-mmc-knowledge-and-impact-manager | False |
 | Globaljobs | Knowledge Management & Communications Support Intern | Internship |  |  | https://www.globaljobs.org/jobs/52124-bilbao-spain-united-nations-human-settlements-programme-un-habitat-knowledge-management-communications-support-intern | False |
+| Globaljobs | Knowledge Management, Learning and Capacity Development Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52504-kenya-corus-international-knowledge-management-learning-and-capacity-development-specialist | False |
 | Globaljobs | Landmine & Cluster Munition Monitor Manager | Early Career |  |  | https://www.globaljobs.org/jobs/52335-geneve-switzerland-international-campaign-to-ban-landmines-cluster-munition-coalition-icbl-cmc-landmine-monitor-manager | False |
 | Globaljobs | Latin America and the Caribbean - Intern | Internship |  |  | https://www.globaljobs.org/jobs/50817-bogota-colombia-international-crisis-group-latin-america-and-the-caribbean-intern | False |
 | Globaljobs | Lawyer, Fundamental Rights Europe | Early Career |  |  | https://www.globaljobs.org/jobs/51932-brussels-belgium-clientearth-lawyer-fundamental-rights-europe | False |
@@ -1595,6 +1597,7 @@
 | Globaljobs | Philanthropy Coordinator | Early Career |  |  | https://www.globaljobs.org/jobs/51158-ottawa-canada-code-philanthropy-coordinator | False |
 | Globaljobs | Philanthropy Manager - Corporate Partnerships | Early Career |  |  | https://www.globaljobs.org/jobs/52478-london-united-kingdom-womankind-worldwide-philanthropy-manager-corporate-partnerships | False |
 | Globaljobs | Policy & Advocacy Intern - Online Safety | Internship |  |  | https://www.globaljobs.org/jobs/50927-brussels-belgium-eurochild-policy-advocacy-intern-online-safety | False |
+| Globaljobs | Policy & Government Affairs Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/52502-washington-dc-zeno-power-policy-government-affairs-specialist | False |
 | Globaljobs | Policy & Insights Lead | Early Career |  |  | https://www.globaljobs.org/jobs/50219-remote-california-evergreen-intelligence-policy-insights-lead | False |
 | Globaljobs | Policy & Project Officer | Early Career |  |  | https://www.globaljobs.org/jobs/51491-brussels-belgium-european-association-of-service-providers-for-persons-with-disabilities-policy-project-officer | False |
 | Globaljobs | Policy & Project Officer | Early Career |  |  | https://www.globaljobs.org/jobs/50496-brussels-belgium-european-university-association-policy-project-officer | False |
@@ -1628,6 +1631,7 @@
 | Globaljobs | Policy Development Coordinator | Early Career |  |  | https://www.globaljobs.org/jobs/50235-hartford-connecticut-state-of-office-policy-and-management-development-coordinator | False |
 | Globaljobs | Policy Development Support Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/51934-washington-dc-icann-policy-development-support-specialist | False |
 | Globaljobs | Policy Development Support Specialist | Early Career |  |  | https://www.globaljobs.org/jobs/51603-washington-dc-icann-policy-development-support-specialist | False |
+| Globaljobs | Policy Development, Competition | Early Career |  |  | https://www.globaljobs.org/jobs/52501-new-york-anthropic-policy-development-competition | False |
 | Globaljobs | Policy Intern | Internship |  |  | https://www.globaljobs.org/jobs/52071-brussels-belgium-federation-internationale-de-l-automobile-region-i-policy-intern | False |
 | Globaljobs | Policy Intern | Internship |  |  | https://www.globaljobs.org/jobs/51619-brussels-belgium-european-association-of-research-and-technology-organisations-policy-intern | False |
 | Globaljobs | Policy Intern | Internship |  |  | https://www.globaljobs.org/jobs/50917-brussels-belgium-motion-picture-association-emea-policy-intern | False |
@@ -2080,6 +2084,7 @@
 | Globaljobs | Senior Advisor (Counter-Terrorism) | Early Career |  |  | https://www.globaljobs.org/jobs/51614-new-york-unops-senior-advisor-counter-terrorism | False |
 | Globaljobs | Senior Advisor (Counter-Terrorism) | Early Career |  |  | https://www.globaljobs.org/jobs/51525-copenhagen-denmark-unops-senior-advisor-counter-terrorism | False |
 | Globaljobs | Senior Advisor Global Partnerships | Early Career |  |  | https://www.globaljobs.org/jobs/52044-ghana-world-vision-senior-advisor-global-partnerships | False |
+| Globaljobs | Senior Advisor MEAL (Community-Based Data Collection Systems and Tools) | Early Career |  |  | https://www.globaljobs.org/jobs/52499-oslo-norway-norwegian-people-s-aid-senior-advisor-meal-community-based-data-collection-systems-and-tools | False |
 | Globaljobs | Senior Advisor – Counter-Terrorism - Retainer ( Fluency in French & English required) | Early Career |  |  | https://www.globaljobs.org/jobs/51395-new-york-unops-senior-advisor-counter-terrorism-retainer-fluency-in-french-english-required | False |
 | Globaljobs | Senior Advisor, Donor Engagement – Sida | Early Career |  |  | https://www.globaljobs.org/jobs/50553-sweden-international-rescue-committee-senior-advisor-donor-engagement-sida | False |
 | Globaljobs | Senior Advisor, Nuclear Energy Policy & Partnerships (SA-NEPP) | Early Career |  |  | https://www.globaljobs.org/jobs/50718-washington-dc-idaho-national-laboratory-senior-advisor-nuclear-energy-policy-partnerships-sa-nepp | False |
@@ -2387,6 +2392,7 @@
 | Globaljobs | Tenure-track Assistant/Associate Professor in South and/or Southeast Asian Political Thought | Early Career |  |  | https://www.globaljobs.org/jobs/50750-singapore-nanyang-technological-university-tenure-track-assistant-associate-professor-in-south-and-or-southeast-asian-political-thought | False |
 | Globaljobs | Tenured Professor in Political Theory | Early Career |  |  | https://www.globaljobs.org/jobs/51519-cambridge-massachusetts-harvard-university-tenured-professor-in-political-theory | False |
 | Globaljobs | Terrorism & Targeted Violence Risk Mitigation Support Landing Page | Early Career |  |  | https://www.globaljobs.org/jobs/52091-arlington-virginia-uicgs-bowhead-family-of-companies-terrorism-targeted-violence-risk-mitigation-support-landing-page | False |
+| Globaljobs | The Allbritton Journalism Institute Fellowship | Early Career |  |  | https://www.globaljobs.org/jobs/52497-washington-dc-the-allbritton-journalism-institute-fellowship | False |
 | Globaljobs | The Donald W. Reynolds Chair in Business Journalism | Early Career |  |  | https://www.globaljobs.org/jobs/51347-lexington-virginia-washington-and-lee-university-the-donald-w-reynolds-chair-in-business-journalism | False |
 | Globaljobs | The NEH Keough-Naughton Fellowship | Early Career |  |  | https://www.globaljobs.org/jobs/50414-notre-dame-indiana-university-of-the-neh-keough-naughton-fellowship | False |
 | Globaljobs | The Public Affairs Reporting (PAR) graduate program | Early Career |  |  | https://www.globaljobs.org/jobs/50890-springfield-illinois-university-of-the-public-affairs-reporting-par-graduate-program | False |
@@ -4274,6 +4280,7 @@
 | Impactpool | New job: ASSOCIATE PROCUREMENT OFFICER UN DOS - United Nations Department of Operational Support New York City P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1247952 | False |
 | Impactpool | New job: Associate Program Director and Program Director CIMMYT - International Maize and Wheat Improvement Center Executive | Internship |  |  | https://www.impactpool.org/jobs/1252255 | False |
 | Impactpool | New job: Associate Programme Officer, DCP/OA (FT-LTD) ITC - International Trade Centre Geneva P-1, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1242017 | False |
+| Impactpool | New job: Associate Project Officer (Clean and Healthy Ocean Global Integrated Program, IOC) UNESCO - United Nations Educational, Scientific and Cultural Organization Paris P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1252818 | False |
 | Impactpool | New job: Associate Radionuclide Engineering Officer (P-2) CTBTO - Comprehensive Nuclear-Test-Ban Treaty Vienna P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1250998 | False |
 | Impactpool | New job: Associate RSD Officer UNHCR - United Nations High Commissioner for Refugees Cairo P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1238801 | False |
 | Impactpool | New job: Associate Scientist (Agronomist) CIP - International Potato Center Agra Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1250577 | False |
@@ -4633,6 +4640,7 @@
 | Impactpool | New job: Information Management (IM) & Geographic Information Systems (GIS) Officer IOM - International Organization for Migration Damascus UG - Ungraded | Internship |  |  | https://www.impactpool.org/jobs/1246761 | False |
 | Impactpool | New job: Information Management Analyst/Sr. Information Management Analyst – Office of Risk Management (ORM) IMF - International Monetary Fund Washington D.C. A06, A07, A08 | Internship |  |  | https://www.impactpool.org/jobs/1244931 | False |
 | Impactpool | New job: Information Management Officer UN OCHA - Office for the Coordination of Humanitarian Affairs Caracas P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1250549 | False |
+| Impactpool | New job: Information Officer UNV - United Nations Volunteers Panama Internship | Internship |  |  | https://www.impactpool.org/jobs/1252845 | False |
 | Impactpool | New job: INFORMATION SYSTEMS OFFICER (Temporary Job Opening) UNCTAD - United Nations Conference on Trade and Development Bangui P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246713 | False |
 | Impactpool | New job: INFORMATION SYSTEMS OFFICER MONUSCO - United Nations Organisation Stabilization Mission in the Democratic Republic of the Congo Kinshasa P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1252773 | False |
 | Impactpool | New job: INFORMATION SYSTEMS OFFICER UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Santiago P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1239259 | False |
@@ -6480,6 +6488,7 @@
 | Inter-American Development Bank | IDB Invest - Investment Associate - Infrastructure and Energy - Andean Region (Lima, PE) | Internship |  |  | https://jobs.iadb.org/job/Lima-IDB-Invest-Investment-Associate-Infrastructure-and-Energy-Andean-Region/1392959200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
 | Inter-American Development Bank | IDB Invest - Investment Associate - Infrastructure and Energy - Andean Region (Quito, EC, 17-07-9041) | Internship |  |  | https://jobs.iadb.org/job/Quito-IDB-Invest-Investment-Associate-Infrastructure-and-Energy-Andean-Region-17-07-9041/1430149000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
 | Inter-American Development Bank | IDB Invest - Investment Management Analyst or Associates - Talent Pool (Christ Church, BB, BB17068) | Internship |  |  | https://jobs.iadb.org/job/Christ-Church-IDB-Invest-Investment-Management-Analyst-or-Associates-Talent-Pool-BB17068/1403071600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
+| Inter-American Development Bank | IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay (Asuncion, PY) | Internship |  |  | https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/1458058100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
 | Inter-American Development Bank | IDB Invest - Investment Officer - Infrastructure and Energy - Caribbean Region (Port of Spain, TT) | Internship |  |  | https://jobs.iadb.org/job/Port-of-Spain-IDB-Invest-Investment-Officer-Infrastructure-and-Energy-Caribbean-Region/1406368900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
 | Inter-American Development Bank | IDB Invest - IT Project Manager & Business Analyst (Washington D.C., US, 20577) | Internship |  |  | https://jobs.iadb.org/job/Washington-D_C_-IDB-Invest-IT-Project-Manager-&-Business-Analyst-DC-20577/1370643200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
 | Inter-American Development Bank | IDB Invest - IT Senior Associates or Officers - Talent Pool (Christ Church, BB, BB17068) | Early Career |  |  | https://jobs.iadb.org/job/Christ-Church-IDB-Invest-IT-Senior-Associates-or-Officers-Talent-Pool-BB17068/1403071900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS | False |
@@ -8661,6 +8670,7 @@
 | UNDP | Project Management Specialist [Open to internal and external applicants] | Internship | Islamabad, Pakistan | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=35382;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Management Support -  Intern | Internship | New York, United States | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38184;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Management Support - Intern | Internship | New York, United States | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=34654;pCalledFrom=FUSESHELL | False |
+| UNDP | Project Manager (Digitalization of Land Services) (Office-Based) (Open to internal and external candidates) | Internship | Port of Spain, Trinidad and Tobago | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38538;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Manager (Open to Internal & External Applicants) | Internship | Dhaka, Bangladesh | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=36733;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Manager (Open to Internal and External Applicants) | Internship | Baghdad, Iraq | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37557;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Manager (Open to Internal and External Applicants) | Internship | Rio de Janeiro, Brazil | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=34507;pCalledFrom=FUSESHELL | False |
@@ -10504,6 +10514,7 @@
 | United Nations Secretariat | ASSOCIATE COORDINATION OFFICER | Early Career | ABUJA | 2026-03-23 | https://careers.un.org/job-openings?job-id=274062 | False |
 | United Nations Secretariat | ASSOCIATE CRIME PREVENTION AND CRIMINAL JUSTICE OFFICER | Early Career | BAMAKO | 2026-08-01 | https://careers.un.org/job-openings?job-id=281194 | False |
 | United Nations Secretariat | ASSOCIATE CRIME PREVENTION AND CRIMINAL JUSTICE OFFICER | Early Career | VIENTIANE | 2026-05-07 | https://careers.un.org/job-openings?job-id=276745 | False |
+| United Nations Secretariat | Associate Cyber Security Officer | Early Career | NEW YORK | 2026-12-21 | https://careers.un.org/job-openings?job-id=290329 | False |
 | United Nations Secretariat | ASSOCIATE DATA SPECIALIST | Early Career | GABORONE | 2026-10-27 | https://careers.un.org/job-openings?job-id=283494 | False |
 | United Nations Secretariat | ASSOCIATE DATA SPECIALIST | Early Career | NAIROBI | 2026-09-24 | https://careers.un.org/job-openings?job-id=283111 | False |
 | United Nations Secretariat | ASSOCIATE DATA SPECIALIST | Early Career | MINSK | 2026-09-23 | https://careers.un.org/job-openings?job-id=283240 | False |
@@ -10895,6 +10906,7 @@
 | United Nations Secretariat | Finance Associate - Treasury Operations | Early Career | HQ Amman | 2026-11-30 | https://careers.un.org/job-openings?job-id=288110 | False |
 | United Nations Secretariat | FINANCE OFFICER | Early Career | Juba | 2026-09-03 | https://careers.un.org/job-openings?job-id=283109 | False |
 | United Nations Secretariat | FINANCE OFFICER | Early Career | NEW YORK | 2026-09-07 | https://careers.un.org/job-openings?job-id=278858 | False |
+| United Nations Secretariat | FIXED ASSET MANAGEMENT OFFICER | Early Career | NAQOURA | 2026-12-27 | https://careers.un.org/job-openings?job-id=290208 | False |
 | United Nations Secretariat | FUEL ASSISTANT | Early Career | PORT-AU-PRINCE | 2026-12-10 | https://careers.un.org/job-openings?job-id=289058 | False |
 | United Nations Secretariat | FUEL OFFICER | Early Career | PORT-AU-PRINCE | 2026-11-26 | https://careers.un.org/job-openings?job-id=288223 | False |
 | United Nations Secretariat | GENERATOR MECHANIC | Early Career | SRINAGAR | 2026-04-28 | https://careers.un.org/job-openings?job-id=274795 | False |
@@ -11299,6 +11311,7 @@
 | United Nations Secretariat | PUBLIC INFORMATION OFFICER | Early Career | NEW YORK | 2026-05-15 | https://careers.un.org/job-openings?job-id=276710 | False |
 | United Nations Secretariat | PUBLIC INFORMATION OFFICER | Early Career | GENEVA | 2026-04-03 | https://careers.un.org/job-openings?job-id=273966 | False |
 | United Nations Secretariat | PUBLIC INFORMATION OFFICER | Early Career | NEW YORK | 2026-03-27 | https://careers.un.org/job-openings?job-id=273886 | False |
+| United Nations Secretariat | RATIONS ASSISTANT | Early Career | PORT-AU-PRINCE | 2026-12-18 | https://careers.un.org/job-openings?job-id=290060 | False |
 | United Nations Secretariat | RECEIVING AND INSPECTION ASSISTANT | Early Career | PORT-AU-PRINCE | 2026-07-29 | https://careers.un.org/job-openings?job-id=281519 | False |
 | United Nations Secretariat | Recruitment Officer | Early Career | FO West Bank | 2026-09-20 | https://careers.un.org/job-openings?job-id=284281 | False |
 | United Nations Secretariat | Recruitment Officer | Early Career | FO West Bank | 2026-08-17 | https://careers.un.org/job-openings?job-id=282075 | False |
@@ -11838,6 +11851,7 @@
 | UNJobs Aggregator (HTML) | Intern, Digital Device, Sofia, Bulgaria | Internship |  |  | https://unjobs.org/vacancies/1786993343599 | False |
 | UNJobs Aggregator (HTML) | Intern, Economic Affairs, Kigali, Rwanda | Internship |  |  | https://unjobs.org/vacancies/1780621653071 | False |
 | UNJobs Aggregator (HTML) | Intern, Executive, Strategy & UN Affairs team, Intersection of AI and climate change, Bonn, Germany | Internship |  |  | https://unjobs.org/vacancies/1784560593953 | False |
+| UNJobs Aggregator (HTML) | Intern, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052112704 | False |
 | UNJobs Aggregator (HTML) | Intern, Geneva | Internship |  |  | https://unjobs.org/vacancies/1796234451099 | False |
 | UNJobs Aggregator (HTML) | Intern, Geneva | Internship |  |  | https://unjobs.org/vacancies/1795867364148 | False |
 | UNJobs Aggregator (HTML) | Intern, I-KORP, Bangkok, Thailand | Internship |  |  | https://unjobs.org/vacancies/1781705171015 | False |
@@ -11986,6 +12000,7 @@
 | UNJobs Aggregator (HTML) | Internship EU Institutions Programme, Brussels, Belgium | Internship |  |  | https://unjobs.org/vacancies/1778024656686 | False |
 | UNJobs Aggregator (HTML) | Internship for Child Protection Programme, UNICEF Bhutan, (Open for Current Final Year Students of Jigme Singye Wangchuck School of Law), Thimphu | Internship |  |  | https://unjobs.org/vacancies/1794286889944 | False |
 | UNJobs Aggregator (HTML) | Internship for the Editorial Team, Geneva | Internship |  |  | https://unjobs.org/vacancies/1790121675361 | False |
+| UNJobs Aggregator (HTML) | Internship in the WTO Procurement Section, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052111767 | False |
 | UNJobs Aggregator (HTML) | Internship Knowledge Management - Social and Behaviour Change (SBC) - UNICEF, Maputo, Mozambique | Internship |  |  | https://unjobs.org/vacancies/1779777599729 | False |
 | UNJobs Aggregator (HTML) | Internship Pipeline - Human Resources, Vienna, Austria | Internship |  |  | https://unjobs.org/vacancies/1780155403508 | False |
 | UNJobs Aggregator (HTML) | Internship Program: Translator/Interpreter (AfCFTA) | Internship |  |  | https://unjobs.org/vacancies/1773429195514 | False |
@@ -12034,7 +12049,9 @@
 | UNJobs Aggregator (HTML) | INTERNSHIP: Priority Africa and External Relations, Multiple | Internship |  |  | https://unjobs.org/vacancies/1778541886434 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Social and Human Sciences, Multiple | Internship |  |  | https://unjobs.org/vacancies/1778541863768 | False |
 | UNJobs Aggregator (HTML) | Internships in the Finance and Corporate Services Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1774379009138 | False |
+| UNJobs Aggregator (HTML) | Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052112229 | False |
 | UNJobs Aggregator (HTML) | Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1795867371813 | False |
+| UNJobs Aggregator (HTML) | Internship–Financial Control, Pension Operations and Analytics, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052109556 | False |
 | UNJobs Aggregator (HTML) | Laboratory Systems Specialist [Open to internal and external applicants], Harare | Internship |  |  | https://unjobs.org/vacancies/1795521650817 | False |
 | UNJobs Aggregator (HTML) | Labour Mobility & Social Inclusion Intern, Netherlands | Internship |  |  | https://unjobs.org/vacancies/1790024489564 | False |
 | UNJobs Aggregator (HTML) | Land Use and Spatial Planning Analyst [Open to internal and external applicants], Ulaanbaatar | Internship |  |  | https://unjobs.org/vacancies/1796637641466 | False |
