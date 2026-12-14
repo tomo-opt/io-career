@@ -1,0 +1,264 @@
+[Organization] United Nations Secretariat
+[Position] SECURITY COORDINATION OFFICER
+[Location] GOMA
+[Deadline] 2026-12-29
+[Link] https://careers.un.org/job-openings?job-id=290341
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Security Coordination Officer
+[Location] KINSHASA
+[Deadline] 2026-12-29
+[Link] https://careers.un.org/job-openings?job-id=290350
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] CHIEF OF UNIT, INVESTIGATIONS
+[Location] BENI
+[Deadline] 2027-01-13
+[Link] https://careers.un.org/job-openings?job-id=290349
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] DEVELOPMENT COORDINATION OFFICER, STRATEGIC PLANNING AND RCO TEAM LEADER
+[Location] TBILISI
+[Deadline] 2026-12-29
+[Link] https://careers.un.org/job-openings?job-id=289186
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ADMINISTRATIVE ASSISTANT
+[Location] N'DJAMENA
+[Deadline] 2026-12-29
+[Link] https://careers.un.org/job-openings?job-id=289734
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] EXTERNAL RELATIONS OFFICER
+[Location] GENEVA
+[Deadline] 2027-01-28
+[Link] https://careers.un.org/job-openings?job-id=289522
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] INFORMATION TECHNOLOGY ASSISTANT
+[Location] NAIROBI
+[Deadline] 2027-01-13
+[Link] https://careers.un.org/job-openings?job-id=289472
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] EXTERNAL RELATIONS OFFICER
+[Location] BRUSSELS
+[Deadline] 2027-01-28
+[Link] https://careers.un.org/job-openings?job-id=289440
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] PROGRAMME MANAGEMENT OFFICER
+[Location] Gibraltar
+[Deadline] 2026-12-21
+[Link] https://careers.un.org/job-openings?job-id=289239
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Manager [Open to internal and external applicants]
+[Location] Dhaka, Bangladesh
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38564;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Analyst (Research) [Open to internal and external applicants]
+[Location] Dhaka, Bangladesh
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38567;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Associate [Open to internal and external applicants]
+[Location] Apia, Samoa
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38365;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNICEF
+[Position] International Consultant – Development of Parenting Support Programmes Based on the Pacific Parenting Toolkit for Target Countries, UNICEF Pacific Multi Country Office – SBC and ECD Section, 6.7 months (Remote with trip) readvertised
+[Location] 
+[Deadline] 
+[Link] https://jobs.unicef.org/jobs/international-consultant-development-of-parenting-support-programmes-based-on-the-pacific-parenting-toolkit-for-target-countries-unicef-pacific-multi-country-office-sbc-and-ecd-section-6-7-mo
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Analyst (Research) [Open to internal and external applicants] Post level NPSA-8 Apply by Dec-28-26 Agency UNDP Location Dhaka, Bangladesh
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38567
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Manager [Open to internal and external applicants] Post level NPSA-9 Apply by Dec-28-26 Agency UNDP Location Dhaka, Bangladesh
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38564
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Finance Associate [Open to internal and external applicants] Post level G7 Apply by Dec-28-26 Agency UNDP Location Kuala Lumpur, Malaysia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38216
+--------------------------------------------------
+[Organization] WFP
+[Position] Finance & Management Services Officer (NOA) Maiduguri
+[Location] Maiduguri, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Maiduguri-Nigeria-The-Federal-RepO/Finance---Management-Services-Officer--NOA--Maiduguri_JR129271
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (VAM) NOA Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Programme-Policy-Officer--VAM--NOA-Abuja_JR129240-2
+--------------------------------------------------
+[Organization] WFP
+[Position] Budget & Programming Officer (NOA) Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Budget---Programming-Officer--NOA--Abuja_JR129181
+--------------------------------------------------
+[Organization] WFP
+[Position] IT Operations Officer (Maiduguri) NOA
+[Location] Maiduguri, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Maiduguri-Nigeria-The-Federal-RepO/IT-Operations-Officer--Maiduguri--NOA_JR129168
+--------------------------------------------------
+[Organization] WFP
+[Position] Business Transformation Officer, NOB - Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Business-Transformation-Officer--NOB---Abuja_JR129021
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (Monitoring) NOA Maiduguri
+[Location] Maiduguri, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Maiduguri-Nigeria-The-Federal-RepO/Programme-Policy-Officer--Monitoring--NOA-Maiduguri_JR129236
+--------------------------------------------------
+[Organization] WFP
+[Position] Supply Chain Officer (NOB) Maiduguri
+[Location] Maiduguri, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Maiduguri-Nigeria-The-Federal-RepO/Supply-Chain-Officer--NOB--Maiduguri_JR129260
+--------------------------------------------------
+[Organization] WFP
+[Position] Risk & Compliance Officer (NOB) Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Risk---Compliance-Officer--NOB--Abuja_JR129218
+--------------------------------------------------
+[Organization] WFP
+[Position] Procurement Officer (NOA) Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Procurement-Officer--NOA--Abuja_JR129197
+--------------------------------------------------
+[Organization] WFP
+[Position] Logistics Officer (Capacity Strengthening)_SC8 based in Vientiane Capital
+[Location] Vientiane, Laos, The People's Dem. Re
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Vientiane-Laos-The-Peoples-Dem-Re/Logistics-Officer--Capacity-Strengthening--SC8-based-in-Vientiane-Capital_JR129244
+--------------------------------------------------
+[Organization] WFP
+[Position] Logistics Officer (NOB) Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Logistics-Officer--NOB--Abuja_JR129239
+--------------------------------------------------
+[Organization] WFP
+[Position] Partnerships & Communicatios Officer
+[Location] Quito, Ecuador, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Quito-Ecuador-The-Republic-Of/Partnerships---Communicatios-Officer_JR129273
+--------------------------------------------------
+[Organization] WFP
+[Position] Intern (Project Management and Coordination Support)
+[Location] Dar-es-Salaam, Tanzania, The United Rep.
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dar-es-Salaam-Tanzania-The-United-Rep/Intern--Project-Management-and-Coordination-Support-_JR129263
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: International Evaluation Team Leader
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-international-evaluation-team-leader
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: National Evaluation Team Member_Gender Equality and Women’s Empowerment Expert
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-national-evaluation-team-membergender-equality-and-women%E2%80%99s-empowerment
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant – Development of Parenting Support Programmes Based on the Pacific Parenting Toolkit for Target Countries, UNICEF Pacific Multi Country Office – SBC and ECD Section, 6.7 months (Remote with trip) readvertised
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797267662544
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Consultance internationale pour la révision de la Politique Nationale de Protection Sociale et de son plan d’action - Bamako, Mali (télétravail) - 3 mois (597208)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797267661314
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Health Innovation Consultant (Health Initiatives), Office of Innovation, Stockholm, Sweden Remote with travel, 8 months, International
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797267658691
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant – Female Education Leaders Capacity-Building Package, 4 months, Juba, Home-based + travel, #597535
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797267650209
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Trainee NIB - Nordic Investment Bank Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253069
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Reviser IMO - International Maritime Organization Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253055
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship in the Ethics, Risk and Compliance Office WTO - World Trade Organization Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253022
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Oficial de Protección 1 ICRC - International Committee of the Red Cross Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253007
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Political Advisor /Movement Cooperation officer ICRC - International Committee of the Red Cross Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253006
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Water & Habitat Officer ICRC - International Committee of the Red Cross Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253005
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Regional Legal Coordinator (Moscow, Russian Federation) ICRC - International Committee of the Red Cross Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253004
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Czech National Graduate Trainee in FDIR System Engineering ESA - European Space Agency Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253001
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Czech National Graduate Trainee in AI-Assisted Flight Software Development ESA - European Space Agency Level not specified
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1253000
+--------------------------------------------------
