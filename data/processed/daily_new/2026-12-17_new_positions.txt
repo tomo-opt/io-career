@@ -1,0 +1,258 @@
+[Organization] United Nations Secretariat
+[Position] Senior Data Science Assistant
+[Location] NEW YORK
+[Deadline] 2027-01-15
+[Link] https://careers.un.org/job-openings?job-id=289847
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Programme Support Officer
+[Location] FO Jordan
+[Deadline] 2026-12-31
+[Link] https://careers.un.org/job-openings?job-id=290161
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Programme Management Assistant
+[Location] NEW YORK
+[Deadline] 2026-12-23
+[Link] https://careers.un.org/job-openings?job-id=290057
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] HUMAN RESOURCES OFFICER
+[Location] ENTEBBE
+[Deadline] 2026-12-24
+[Link] https://careers.un.org/job-openings?job-id=290501
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] FINANCE OFFICER
+[Location] ENTEBBE
+[Deadline] 2026-12-24
+[Link] https://careers.un.org/job-openings?job-id=290575
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] MEDICAL OFFICER
+[Location] NEW YORK
+[Deadline] 2027-01-30
+[Link] https://careers.un.org/job-openings?job-id=288772
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SPECIAL ASSISTANT, POLITICAL AFFAIRS
+[Location] NEW YORK
+[Deadline] 2026-12-30
+[Link] https://careers.un.org/job-openings?job-id=288697
+--------------------------------------------------
+[Organization] UNDP
+[Position] Inclusive Value Chains Analyst (Open to internal and external applicants)
+[Location] Panama City, Panama
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38051;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Inclusive Value Chains Analyst (Open to internal and external applicants) Post level IPSA-8 Apply by Dec-23-26 Agency UNDP Location Panama City, Panama
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38051
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Analista de Desarrollo e Inclusión Social (En Oficina) (Abierto a candidatos/as internos y externos) Post level NPSA-8 Apply by Dec-30-26 Agency UNDP Location Mexico
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38637
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Asociado/a en Gestión de la Información (Abierto a candidatos internos y externos) Post level NPSA-7 Apply by Dec-23-26 Agency UNDP Location Guatemala City, Guatemala
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38196
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Analista de Política Climática (Abierto a candidatos internos y externos) Post level NPSA-8 Apply by Dec-30-26 Agency UNDP Location Mexico, Mexico
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38643
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Assistant (Targeting)- SC 4- Gaza
+[Location] Gaza, West Bank & Gaza
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Gaza-West-Bank--Gaza/Programme-Assistant--Targeting---SC-4--Gaza_JR129286
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Assistant (Value Chains)- SC 5- Gaza
+[Location] Gaza, West Bank & Gaza
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Gaza-West-Bank--Gaza/Programme-Assistant--Value-Chains---SC-5--Gaza_JR129291
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Associate (VAM)- SC 6- Gaza
+[Location] Gaza, West Bank & Gaza
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Gaza-West-Bank--Gaza/Programme-Associate--VAM---SC-6--Gaza_JR129298
+--------------------------------------------------
+[Organization] WFP
+[Position] Assistant Executive Director, Partnerships and Innovation
+[Location] Rome, Italy
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Rome-Italy/Assistant-Executive-Director--Partnerships-and-Innovation_JR129338
+--------------------------------------------------
+[Organization] WFP
+[Position] Assistant Executive Director, Programme and Delivery
+[Location] Rome, Italy
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Rome-Italy/Assistant-Executive-Director--Programme-and-Delivery_JR129343
+--------------------------------------------------
+[Organization] WFP
+[Position] Assistant Executive Director, Field Operations
+[Location] Rome, Italy
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Rome-Italy/Assistant-Executive-Director--Field-Operations_JR129344
+--------------------------------------------------
+[Organization] UNFPA
+[Position] CONSULTANT(E) EXPERT(E) NATIONAL(E) EN LOGISTIQUE ET PASSATION DES MARCHÉS POUR L’ÉLABORATION DU DOSSIER D’APPEL D’OFFRES RELATIF AU DISPOSITIF NATIONAL DE PRESTATIONS LOGISTIQUES INTÉGRÉES DU RGPH2 EN RDC
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/consultante-experte-nationale-en-logistique-et-passation-des-march%C3%A9s-pour-l%E2%80%99%C3%A9laboration-du
+--------------------------------------------------
+[Organization] UNFPA
+[Position] CONSULTANT(E) EXPERT(E) NATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR ELABORER LES DOCUMENTS DE SAUVEGARDE ENVIRONNEMENTALE ET SOCIALE DU PROJET RGPH2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Asociado/a en Gestión de la Información (Abierto a candidatos internos y externos), Guatemala City
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797494444627
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Social Media Intern
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797487253744
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Call for application: International Consultant: Development of the Community Mobilization Toolkit, Islamabad
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797487241156
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Officer (LP2) ICMPD - International Centre for Migration Policy Development Islamabad LP2, Local Professional 2 - Locally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254265
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Officer - Corporate Finance and Cost Management IRRI - International Rice Research Institute Los Baños Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254264
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Digital Communications Officer (temporary job opening) ICJ - International Court of Justice The Hague Mid
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254263
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: AI-Assisted Communications Consultant CIP - International Potato Center Lima Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254251
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Legal Specialist CIP - International Potato Center Lima Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254250
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Finance Manager (Budgeting and Reporting) Sudan - Internal Only NRC - Norwegian Refugee Council Sudan 9
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254247
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: PROGRAMME MANAGEMENT OFFICER UNEP - United Nations Environment Programme Nairobi P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254243
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Support Officer at Programme Support Office -For internal and external candidates - LDC Band UNRWA - United Nations Relief and Works Agency for Palestinian Refugees Jordan LDC Band F
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254237
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: ECONOMIC AFFAIRS OFFICER UNECE - United Nations Economic Commission for Europe Geneva P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254235
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern - Programme Support UNHABITAT - United Nations Human Settlements Programme Rabat Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254230
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Political Desk Editor, Political Unit Location
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52535-washington-dc-cnn-political-desk-editor-unit-location
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Government Relations, Associate
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52534-new-york-blackstone-government-relations-associate
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Intern – Department of External Relations (Partnerships and Engagement)
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52533-incheon-korea-republic-of-green-climate-fund-gcf-intern-department-external-relations-partnerships-and-engagement
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director of Program Innovation, Monitoring, Evaluation & Learning
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52532-remote-nigeria-notify-health-director-of-program-innovation-monitoring-evaluation-learning
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Public Policy Manager
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52531-arlington-virginia-national-security-institute-nsi-public-policy-manager
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Visiting Assistant Professor Of Political Science (Political Theory)
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52530-schenectady-new-york-union-college-visiting-assistant-professor-of-political-science-theory
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] 2027 Nonresident Fellow, Independent America Program
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52529-new-york-institute-for-global-affairs-iga-2027-nonresident-fellow-independent-america-program
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Manager, Individual Philanthropy - BRAC USA
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52528-new-york-brac-usa-manager-individual-philanthropy
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Project Manager
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52527-brussels-belgium-verband-deutscher-maschinen-und-anlagenbau-vdma-project-manager
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] Digital Asset Management Intern (ResourceSpace)
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4243159/digital-asset-management-intern-resourcespace
+--------------------------------------------------
