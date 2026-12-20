@@ -1,0 +1,216 @@
+[Organization] United Nations Secretariat
+[Position] Vehicle Control Officer
+[Location] AMMAN
+[Deadline] 2027-01-03
+[Link] https://careers.un.org/job-openings?job-id=290833
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ADMINISTRATIVE ASSISTANT
+[Location] DAMASCUS
+[Deadline] 2026-12-27
+[Link] https://careers.un.org/job-openings?job-id=290678
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] INFORMATION MANAGEMENT OFFICER
+[Location] GENEVA
+[Deadline] 2027-02-02
+[Link] https://careers.un.org/job-openings?job-id=290827
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] PRINCIPAL POLITICAL AFFAIRS OFFICER
+[Location] GENEVA
+[Deadline] 2026-12-26
+[Link] https://careers.un.org/job-openings?job-id=290825
+--------------------------------------------------
+[Organization] WFP
+[Position] Human Resources Officer (Operations), CST-I, South Sudan
+[Location] Juba, Sudan, Republic of South
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Juba-Sudan-Republic-of-South/Human-Resources-Officer--Operations---CST-I--South-Sudan_JR129455-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (Nutrition) SC-8
+[Location] Santo Domingo, Dominican Republic, The
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Santo-Domingo-Dominican-Republic-The/Programme-Policy-Officer--Nutrition--SC-8_JR129281
+--------------------------------------------------
+[Organization] WFP
+[Position] Internship - High Value Donor Team, Private Sector Partnerships Division in Rome, Italy
+[Location] Rome, Italy
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Rome-Italy/Internship---High-Value-Donor-Team--Private-Sector-Partnerships-Division-in-Rome--Italy_JR129347
+--------------------------------------------------
+[Organization] WFP
+[Position] Procurement Assistant, Service Contract (SC-5)
+[Location] Kigali, Rwanda, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Kigali-Rwanda-The-Republic-Of/Procurement-Assistant--Service-Contract--SC-5-_JR129427-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (EPR) NOB Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Programme-Policy-Officer--EPR--NOB-Abuja_JR129367
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer  (CPM) SC-8 Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Programme-Policy-Officer---CPM--SC-8-Abuja_JR129365
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (NOC) Kano
+[Location] Kano, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Kano-Nigeria-The-Federal-RepO/Programme-Policy-Officer--NOC--Kano_JR129368
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (Social Protection) NOC, Abuja
+[Location] Abuja, Nigeria, The Federal Rep.O
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Abuja-Nigeria-The-Federal-RepO/Programme-Policy-Officer--Social-Protection--NOC--Abuja_JR129389
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Analista de Comunicación Estratégica para Cooperación Internacional y Relaciones Institucionales, Mexico
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797624044337
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Analista de Relaciones Institucionales, Protocolo y Cooperación Internacional, Mexico
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797624045023
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant – Country Health Financing Analytics, Addis Ababa
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797746451262
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - High Value Donor Team, Private Sector Partnerships Division, Rome, Italy
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1797743061169
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Grants Coordination Officer, Ukraine IDEA - International Institute for Democracy and Electoral Assistance Kyiv Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254840
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Assistant, Ukraine IDEA - International Institute for Democracy and Electoral Assistance Kyiv Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254839
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Communications Officer, Ukraine IDEA - International Institute for Democracy and Electoral Assistance Kyiv Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254838
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Vehicle Control Officer-For Internal and External Candidates UNRWA - United Nations Relief and Works Agency for Palestinian Refugees Amman 13
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254837
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: International Consultant – Country Health Financing Analytics UNECA - United Nations Economic Commission for Africa Addis Ababa CON
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254836
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Physical Rehabilitation Project Manager 1 (800246) ICRC - International Committee of the Red Cross Kabul B3
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254833
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Physical Rehabilitation Projec...s ICRC - International Committee of the Red Cross Kabul B3
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254832
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Physical Rehabilitation Project Manager 1 (800246) ICRC - International Committee of the Red Cross Kabul B3
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254831
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: PRINCIPAL POLITICAL AFFAIRS OFFICER UN IIIM Syria- International, Impartial and Independent Mechanism Damascus | Geneva D-1, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254830
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INFORMATION MANAGEMENT OFFICER UN IIIM Syria- International, Impartial and Independent Mechanism Geneva P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254829
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Head of Intake, Policy and Reporting, Office of Audit and Investigation Services (OAIS), New York, FTA, P-4 UNFPA - United Nations Population Fund New York City P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254826
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Forestry Officier FAO - Food and Agriculture Organization of the United Nations Libreville P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254825
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Fishery Officer (Fisheries Management) FAO - Food and Agriculture Organization of the United Nations Rome P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254824
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Security Officer (temporary job opening) ICJ - International Court of Justice The Hague Mid
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254818
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Press Officer UN DGC - United Nations Department of Global Communications New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254816
+--------------------------------------------------
+[Organization] Impactpool
+[Position] CLAIMS OFFICER MONUSCO - United Nations Organisation Stabilization Mission in the Democratic Republic of the Congo Entebbe P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254810
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Public Information Intern UN DGC - United Nations Department of Global Communications Remote | New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254809
+--------------------------------------------------
+[Organization] Impactpool
+[Position] PROPERTY DISPOSAL OFFICER MONUSCO - United Nations Organisation Stabilization Mission in the Democratic Republic of the Congo Entebbe P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254807
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Witness Support Officer UN IIIM Syria- International, Impartial and Independent Mechanism Geneva P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254804
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Consultant International Trade Law (CLOUT) UNOLA - Office of Legal Affairs Vienna CON
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254803
+--------------------------------------------------
