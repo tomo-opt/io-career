@@ -1,0 +1,240 @@
+[Organization] United Nations Secretariat
+[Position] Programme Management Officer, Administration
+[Location] NEW YORK
+[Deadline] 2027-01-21
+[Link] https://careers.un.org/job-openings?job-id=291008
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ADMINISTRATIVE ASSISTANT
+[Location] KUALA LUMPUR
+[Deadline] 2026-12-29
+[Link] https://careers.un.org/job-openings?job-id=290966
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] HUMANITARIAN AFFAIRS OFFICER
+[Location] BEIRUT
+[Deadline] 2027-01-06
+[Link] https://careers.un.org/job-openings?job-id=289103
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ASSOCIATE HUMANITARIAN AFFAIRS OFFICER
+[Location] NEW YORK
+[Deadline] 2027-01-21
+[Link] https://careers.un.org/job-openings?job-id=290787
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] HUMANITARIAN AFFAIRS OFFICER
+[Location] CARACAS
+[Deadline] 2027-01-06
+[Link] https://careers.un.org/job-openings?job-id=290756
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ASSOCIATE HUMANITARIAN AFFAIRS OFFICER
+[Location] PORT-AU-PRINCE
+[Deadline] 2027-01-06
+[Link] https://careers.un.org/job-openings?job-id=290747
+--------------------------------------------------
+[Organization] UNDP
+[Position] Associé(e) de projet [Ouvert aux candidats internes & externes]
+[Location] Bamako, Mali
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38756;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Communications Assistant (Internal and External Engagement) - [Open to affected staff and personnel only]
+[Location] Dhaka, Bangladesh
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38676;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Spécialiste National(e) en Changement Climatique  [Ouvert aux candidats internes & externes]
+[Location] Bamako, Mali
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38751;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Assistant, Support to HIV and Building Resilient and Sustainable Systems for Health/Social Services Facilities (Open to internal and external applicants) Post level NPSA-5 Apply by Dec-29-26 Agency UNDP Location Podgorica, Montenegro
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38747
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Associate - Joint UN Programme for Acceleration of Albania’s EU Accession and SDGs ( open to internal and external applicants) Post level NPSA-6 Apply by Jan-5-27 Agency UNDP Location Albania
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38739
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Analista administrativo de proyectos con instituciones electorales (En Oficina) (Abierto a candidatos internos y externos) Post level NPSA-8 Apply by Jan-5-27 Agency UNDP Location Mexico
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38758
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Spécialiste National(e) en Changement Climatique [Ouvert aux candidats internes & externes] Post level NPSA-10 Apply by Jan-5-27 Agency UNDP Location Bamako, Mali
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38751
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Associé(e) de projet [Ouvert aux candidats internes & externes] Post level NPSA-7 Apply by Jan-6-27 Agency UNDP Location Bamako, Mali
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38756
+--------------------------------------------------
+[Organization] WFP
+[Position] Monitoring Assistant
+[Location] Dadaab, Kenya, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dadaab-Kenya-The-Republic-Of/Monitoring-Assistant_JR129509
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Urban Heat Course Content Development)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798012845478
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Open edX and Google Earth Engine Integration)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798012844991
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Communication and Digital Media Intern, Beirut
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798005672156
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Country Director – Lebanon (International) – Re-advertisement Geneva Call Beirut Country Director
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1254969
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Monitoring, Evaluation Accountability and Learning (MEAL) Analyst [Open to Tier 0, 1 & 2 applicants] UNDP - United Nations Development Programme Baghdad IPSA-8, International Personnel Services Agreement - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255422
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Refugee Health and Social Integration Intern ( Spring2027) IRC - International Rescue Committee Silver Spring Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255417
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Health AI Specialist IRC - International Rescue Committee New York City Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255416
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Asistente de Finanzas IRC - International Rescue Committee Caracas Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255415
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern - Americas and Indigenous issues (2 positions) SCAD - The Security Council Affairs Division New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255414
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Oficial de finanzas IRC - International Rescue Committee Caracas Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255413
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Digital Communications Manager IRC - International Rescue Committee Brussels Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255412
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Political Intern SCAD - The Security Council Affairs Division Remote | New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255411
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Public Information Officer SCAD - The Security Council Affairs Division New York City P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255410
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Humanitarian Affairs Officer / Head of Strategy and Coordination UN OCHA - Office for the Coordination of Humanitarian Affairs Port-au-Prince P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255408
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Humanitarian Affairs Officer / Head of Sub-Office UN OCHA - Office for the Coordination of Humanitarian Affairs Caracas P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255403
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Communication and Digital Media Intern UN RCO - United Nations Resident Coordinator's Office Beirut Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255402
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern - Americas and Indigenous issues (2 positions) UNDPPA-DPO - United Nations Departments of Political and Peacebuilding Affairs and Peace Operations New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255401
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Digital Communications Intern UN DGC - United Nations Department of Global Communications Vienna Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255400
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: FINANCE AND BUDGET OFFICER UN OCHA - Office for the Coordination of Humanitarian Affairs Istanbul P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255399
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern RCO Peru - Communications and Partnerships UN RCO - United Nations Resident Coordinator's Office Lima Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255397
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Humanitarian Affairs Officer/ Coordination UN OCHA - Office for the Coordination of Humanitarian Affairs Gaza P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255396
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Humanitarian Affairs Officer UN OCHA - Office for the Coordination of Humanitarian Affairs Washington D.C. P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255390
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: LEGAL OFFICER UNOLA - Office of Legal Affairs New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255389
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Research Intern UNDPKO - Department of Peacekeeping Operations Remote | New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255388
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] Proceeds of Crime and International Cooperation - STA
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4244142/proceeds-crime-and-international-cooperation-sta
+--------------------------------------------------
