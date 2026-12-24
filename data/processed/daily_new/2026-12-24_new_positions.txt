@@ -1,0 +1,420 @@
+[Organization] United Nations Secretariat
+[Position] SENIOR ECONOMIC AFFAIRS OFFICER
+[Location] MEXICO CITY
+[Deadline] 2027-02-06
+[Link] https://careers.un.org/job-openings?job-id=290783
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] DIRECTOR, POPULATION AFFAIRS
+[Location] NEW YORK
+[Deadline] 2027-02-06
+[Link] https://careers.un.org/job-openings?job-id=289855
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] POPULATION AFFAIRS OFFICER
+[Location] NEW YORK
+[Deadline] 2027-02-06
+[Link] https://careers.un.org/job-openings?job-id=289333
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] AVIATION SAFETY ASSISTANT
+[Location] PORT-AU-PRINCE
+[Deadline] 2027-01-07
+[Link] https://careers.un.org/job-openings?job-id=290629
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] RESEARCH ASSISTANT
+[Location] NEW YORK
+[Deadline] 2027-01-07
+[Link] https://careers.un.org/job-openings?job-id=290440
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Programme Management Assistant
+[Location] VALENCIA
+[Deadline] 2026-12-30
+[Link] https://careers.un.org/job-openings?job-id=287142
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] CRIME PREVENTION AND CRIMINAL JUSTICE OFFICER
+[Location] VIENNA
+[Deadline] 2027-01-22
+[Link] https://careers.un.org/job-openings?job-id=290418
+--------------------------------------------------
+[Organization] UNDP
+[Position] Internship - Dagana
+[Location] Thimphu, Bhutan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38804;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Research and Partnerships Intern
+[Location] Türkiye
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38775;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Support Intern
+[Location] United Arab Emirates
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38774;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Communications, Social Media and Graphic Design Intern
+[Location] Bonn, Germany
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38789;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Procurement Analyst-[Open to internal and external applicants]
+[Location] Chisinau, Republic of Moldova
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38786;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Programme Coordinator [Open to internal and external applicants]
+[Location] Tirana, Albania
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38785;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Nature Investments Intern - Planet Hub, BPPS -  (Homebased, 4 Positions)
+[Location] Madrid, Spain
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38757;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Programme Coordinator [Open to internal and external applicants] Post level NPSA-9 Apply by Jan-6-27 Agency UNDP Location Tirana, Albania
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38785
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Intern - Governance and Gender (2 positions) Post level IN Apply by Jan-7-27 Agency UNDP Location Seoul, Korea, Republic of
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38292
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Youth and Social Innovation Lead [Open to internal and external applicants] Post level NPSA-9 Apply by Jan-10-27 Agency UNDP Location Kuala Lumpur, Malaysia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38511
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Green Energy Support Internship Post level IN Apply by Dec-25-26 Agency UNDP Location Home Based
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38683
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Communications, Social Media and Graphic Design Intern Post level IN Apply by Jan-20-27 Agency UNDP Location Bonn, Germany
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38789
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Programme Specialist (Planet) [Open to internal and external applicants] Post level NOC Apply by Jan-6-27 Agency UNDP Location Honiara, Solomon Islands
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38027
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Procurement Analyst-[Open to internal and external applicants] Post level NPSA-8 Apply by Jan-6-27 Agency UNDP Location Chisinau, Moldova
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38786
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Associado(a) Produtor(a) Editorial e de Conteúdo (2 vagas) (Home Based) - [Open to internal and external applicants] Post level NPSA-6 Apply by Jan-6-27 Agency UNDP Location Brasilia, Brazil
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38797
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Internship - Dagana Post level ADM Apply by Jan-3-27 Agency UNDP Location Thimphu, Bhutan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38804
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Nature Investments Intern - Planet Hub, BPPS - (Homebased, 4 Positions) Post level IN Apply by Jan-6-27 Agency UNDP Location Madrid, Spain
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38757
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Research and Partnerships Intern Post level IN Apply by Jan-12-27 Agency UNDP Location Türkiye
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38775
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Support Intern Post level IN Apply by Jan-12-27 Agency UNDP Location United Arab Emirates
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38774
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Assistant (Food Systems & Resilience)-SC5 - Beledweyne
+[Location] Beledweyne (Belet Uen), Somalia, The Dem. Rep. Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Beledweyne-Belet-Uen-Somalia-The-Dem-Rep-Of/Programme-Assistant--Food-Systems---Resilience--SC5---Beledweyne_JR129552-2
+--------------------------------------------------
+[Organization] WFP
+[Position] Gender, Protection, and Inclusion (GPI) Officer
+[Location] Dili, Timor-Leste
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dili-Timor-Leste/Gender--Protection--and-Inclusion--GPI--Officer_JR129586
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer NOA
+[Location] Gonaives, Haiti, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Gonaives-Haiti-The-Republic-Of/Programme-Policy-Officer-NOA_JR129141
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Assistant / Business Support Assistant (SC5)
+[Location] Colombo, Sri Lanka, Dem.Soc.Rep. Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Colombo-Sri-Lanka-DemSocRep-Of/Programme-Assistant---Business-Support-Assistant--SC5-_JR129559
+--------------------------------------------------
+[Organization] WFP
+[Position] Management Services Associate (Engineering)
+[Location] Nairobi, Kenya, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Nairobi-Kenya-The-Republic-Of/Management-Services-Associate--Engineering-_JR129326-1
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: National Evaluation Team Member_Population Dynamics Expert
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-national-evaluation-team-memberpopulation-dynamics-expert
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Individual Consultant: National Evaluation Team Member_SRHR Expert (including Adolescents and Youth SRHR)
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/individual-consultant-national-evaluation-team-membersrhr-expert-including-adolescents-and
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Director, Programme Division, Nairobi, D-2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/director-programme-division-nairobi-d-2
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Regional Director, Arab States, Cairo, D-2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/regional-director-arab-states-cairo-d-2
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Regional Director, Eastern Europe and Central Asia, Istanbul, D-2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/regional-director-eastern-europe-and-central-asia-istanbul-d-2
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Director, Humanitarian Response Division, Geneva, D-2
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/director-humanitarian-response-division-geneva-d-2
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Urban Heat Course Content Development), Beijing
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798099244760
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Open edX and Google Earth Engine Integration), Beijing
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798099244281
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship, Dagana, Thimphu
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798092063739
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] HR Intern - Talent Development, Communication and Outreach, New York
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798092050644
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] ONU Mujeres Guatemala: Consultoría asesoría técnica especializada al área de Gobernanza y Participación Política - Contrato Individual Retainer Internacional, Guatemala
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798088495509
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Digital Marketing Intern, Copenhagen
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798088624042
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Finance and Grants Officer, The Gambia IDEA - International Institute for Democracy and Electoral Assistance Banjul Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255647
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Administrative Assistant ESGBV, Abuja (Nigeria) IDEA - International Institute for Democracy and Electoral Assistance Abuja Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255646
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Auxiliar de Salud IRC - International Rescue Committee Cucuta Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255645
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Virtual Supplemental Case Management (VSCM) Intern IRC - International Rescue Committee Remote | United States Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255644
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Career Development Specialist, NVPPA IRC - International Rescue Committee Remote | United States Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255643
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Protection Officer IRC - International Rescue Committee Mae Hong Son | Ban Mai | Surin | Ratchaburi | Kanchanaburi Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255642
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Protection Officer IRC - International Rescue Committee Kanchanaburi | Mae Hong Son | Ratchaburi Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255641
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: LEGAL OFFICER UNOLA - Office of Legal Affairs New York City P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255629
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Director, Population Affairs UNDESA - United Nations Department of Economic and Social Affairs New York City D-2, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255628
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: HR Intern - Talent Development, Communication and Outreach UN DMSPC - Department of Management Strategy, Policy and Compliance New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255627
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255623
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: PROGRAMME MANAGEMENT OFFICER UNEP - United Nations Environment Programme Nairobi P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255622
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: SENIOR ECONOMIC AFFAIRS OFFICER UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Mexico City P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255619
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Population Affairs Officer UNDESA - United Nations Department of Economic and Social Affairs New York City P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255618
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: ASISTENTE FINANCIERO (Análisis financiero) - G4 IOM - International Organization for Migration Bogotá GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255617
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Business & Human Rights Project Director
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52608-remote-new-york-global-rights-compliance-business-human-project-director
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Government Relations Assistant
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52607-washington-dc-center-for-us-global-leadership-government-relations-assistant
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] 2027 Arlie Schardt Economic Policy Fellow
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52606-washington-dc-friends-of-the-earth-2027-arlie-schardt-economic-policy-fellow
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Senior Director of US Policy & Advocacy
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52605-washington-dc-prosper-global-senior-director-of-us-policy-advocacy
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Associate International Relations Strategy Researcher
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52604-washington-dc-rand-associate-international-relations-strategy-researcher
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Assistant Director, Global Partners
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52603-new-york-fordham-university-assistant-director-global-partners
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Political Science Adjunct Faculty
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52602-syracuse-new-york-suny-onondaga-community-college-political-science-adjunct-faculty
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Visiting Assistant Professor of Politics
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52601-lewiston-maine-bates-college-visiting-assistant-professor-of-politics
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Intern Sustainability and Environment
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52600-brussels-belgium-medtech-europe-intern-sustainability-and-environment
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Post-Trade Treasury and Derivatives Officer
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52599-paris-france-council-of-europe-development-bank-post-trade-treasury-and-derivatives-officer
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Programme Manager, Africa Team (UK Based) - December 2026
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52598-london-united-kingdom-westminster-foundation-for-democracy-wfd-programme-manager-africa-team-uk-based-december-2026
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Associate, Program Finance
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52597-washington-dc-evidence-action-associate-program-finance
+--------------------------------------------------
