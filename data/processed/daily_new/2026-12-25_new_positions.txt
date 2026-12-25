@@ -1,0 +1,198 @@
+[Organization] United Nations Secretariat
+[Position] LOGISTICS OFFICER
+[Location] PORT-AU-PRINCE
+[Deadline] 2027-01-08
+[Link] https://careers.un.org/job-openings?job-id=291067
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] HUMAN RESOURCES ASSISTANT
+[Location] NEW YORK
+[Deadline] 2027-01-08
+[Link] https://careers.un.org/job-openings?job-id=291065
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SENIOR BENEFITS ASSISTANT
+[Location] NEW YORK
+[Deadline] 2027-01-08
+[Link] https://careers.un.org/job-openings?job-id=290743
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Programme Management Assistant
+[Location] LOME
+[Deadline] 2027-01-08
+[Link] https://careers.un.org/job-openings?job-id=290631
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] CARPENTER
+[Location] BRINDISI
+[Deadline] 2027-01-23
+[Link] https://careers.un.org/job-openings?job-id=290094
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] ECONOMIC AFFAIRS OFFICER
+[Location] NEW YORK
+[Deadline] 2027-01-23
+[Link] https://careers.un.org/job-openings?job-id=290144
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] HUMAN RIGHTS OFFICER
+[Location] GENEVA
+[Deadline] 2026-12-31
+[Link] https://careers.un.org/job-openings?job-id=291095
+--------------------------------------------------
+[Organization] UNDP
+[Position] Security Assistant[ ouvert aux candidats internes & externes ]
+[Location] Dakar, Senegal
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37791;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Project Monitoring Associate [Open to internal and external applicants]
+[Location] Skopje, North Macedonia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38813;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNICEF
+[Position] Internship: Grants Management - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597803
+[Location] 
+[Deadline] 
+[Link] https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland
+--------------------------------------------------
+[Organization] UNICEF
+[Position] Internship: Programme Development and Quality - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597802
+[Location] 
+[Deadline] 
+[Link] https://jobs.unicef.org/jobs/internship-programme-development-and-quality-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597802-switzerland
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Analista de Clima de Negocios (Abierto a candidatos internos y externos) Post level NPSA-8 Apply by Jan-10-27 Agency UNDP Location Tegucigalpa, Honduras
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38817
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Project Monitoring Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-31-26 Agency UNDP Location Skopje, North Macedonia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38813
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Jan-7-27 Agency UNDP Location Ashkhabad, Turkmenistan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Open edX and Google Earth Engine Integration)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798185652039
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Urban Heat Course Content Development)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798185651511
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Local Interns (Roster)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798174893502
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship: Grants Management - Education Cannot Wait (ECW), Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798174920000
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship: Programme Development and Quality - Education Cannot Wait (ECW), Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798174919545
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Couples Curriculum Development Consultant IRC - International Rescue Committee Remote | Somalia Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255761
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Self-Managed Care Training Materials Consultant IRC - International Rescue Committee Remote | South Sudan Senior - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255760
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Housing & Logistics Coordinator IRC - International Rescue Committee Richmond | Charlottesville Mid - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255759
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Middle School Alliance (MSA) Program Assistant IRC - International Rescue Committee Richmond Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255758
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Social Affairs Intern UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Santiago Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255746
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Economic Affairs Officer UNDESA - United Nations Department of Economic and Social Affairs New York City P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255745
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INTERN - AUXILIAR DE COMUNICACIÓN DIGITAL GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255742
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INTERN - AUXILIAR DE COMUNICACIÓN, DISEÑO GRÁFICO GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255738
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Program Manager, PST UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Remote | Chapel Hill Senior
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255736
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Resident Advisor (CDOT) - FADM2 IMF - International Monetary Fund Bangkok A11, A12, A13, A14 - International Professional - Internationally recruited position
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255733
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Data and Platform Manager IUCN - International Union for Conservation of Nature New Delhi P2
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255732
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255731
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Research Consultant
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52484-washington-dc-felyri-consulting-limited-research-consultant
+--------------------------------------------------
+[Organization] ReliefWeb Aggregator
+[Position] MEAL Intern_Nairobi
+[Location] 
+[Deadline] 
+[Link] https://reliefweb.int/job/4244378/meal-internnairobi
+--------------------------------------------------
