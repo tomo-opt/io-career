@@ -1,38 +1,19 @@
 | org_name | job_title | job_type | location | deadline | job_url | is_new_today |
 |---|---|---|---|---|---|---|
-| Globaljobs | Research Consultant | Early Career |  |  | https://www.globaljobs.org/jobs/52484-washington-dc-felyri-consulting-limited-research-consultant | True |
-| Impactpool | New job: Couples Curriculum Development Consultant IRC - International Rescue Committee Remote | Somalia Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255761 | True |
-| Impactpool | New job: Data and Platform Manager IUCN - International Union for Conservation of Nature New Delhi P2 | Internship |  |  | https://www.impactpool.org/jobs/1255732 | True |
-| Impactpool | New job: Economic Affairs Officer UNDESA - United Nations Department of Economic and Social Affairs New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255745 | True |
-| Impactpool | New job: Housing & Logistics Coordinator IRC - International Rescue Committee Richmond | Charlottesville Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255759 | True |
-| Impactpool | New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255731 | True |
-| Impactpool | New job: INTERN - AUXILIAR DE COMUNICACIÓN DIGITAL GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255742 | True |
-| Impactpool | New job: INTERN - AUXILIAR DE COMUNICACIÓN, DISEÑO GRÁFICO GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255738 | True |
-| Impactpool | New job: Middle School Alliance (MSA) Program Assistant IRC - International Rescue Committee Richmond Junior - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1255758 | True |
-| Impactpool | New job: Resident Advisor (CDOT) - FADM2 IMF - International Monetary Fund Bangkok A11, A12, A13, A14 - International Professional - Internationally recruited position | Internship |  |  | https://www.impactpool.org/jobs/1255733 | True |
-| Impactpool | New job: Self-Managed Care Training Materials Consultant IRC - International Rescue Committee Remote | South Sudan Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255760 | True |
-| Impactpool | New job: Senior Program Manager, PST UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Remote | Chapel Hill Senior | Internship |  |  | https://www.impactpool.org/jobs/1255736 | True |
-| Impactpool | New job: Social Affairs Intern UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Santiago Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255746 | True |
-| ReliefWeb Aggregator | MEAL Intern_Nairobi | Internship |  |  | https://reliefweb.int/job/4244378/meal-internnairobi | True |
-| UN Women | Job Title Analista de Clima de Negocios (Abierto a candidatos internos y externos) Post level NPSA-8 Apply by Jan-10-27 Agency UNDP Location Tegucigalpa, Honduras | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38817 | True |
-| UN Women | Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Jan-7-27 Agency UNDP Location Ashkhabad, Turkmenistan | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343 | True |
-| UN Women | Job Title Project Monitoring Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-31-26 Agency UNDP Location Skopje, North Macedonia | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38813 | True |
-| UNDP | Project Monitoring Associate [Open to internal and external applicants] | Internship | Skopje, North Macedonia | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38813;pCalledFrom=FUSESHELL | True |
-| UNDP | Security Assistant[ ouvert aux candidats internes & externes ] | Internship | Dakar, Senegal | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37791;pCalledFrom=FUSESHELL | True |
-| UNICEF | Internship: Grants Management - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597803 | Internship |  |  | https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland | True |
-| UNICEF | Internship: Programme Development and Quality - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597802 | Internship |  |  | https://jobs.unicef.org/jobs/internship-programme-development-and-quality-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597802-switzerland | True |
-| United Nations Secretariat | CARPENTER | Early Career | BRINDISI | 2027-01-23 | https://careers.un.org/job-openings?job-id=290094 | True |
-| United Nations Secretariat | ECONOMIC AFFAIRS OFFICER | Early Career | NEW YORK | 2027-01-23 | https://careers.un.org/job-openings?job-id=290144 | True |
-| United Nations Secretariat | HUMAN RESOURCES ASSISTANT | Early Career | NEW YORK | 2027-01-08 | https://careers.un.org/job-openings?job-id=291065 | True |
-| United Nations Secretariat | HUMAN RIGHTS OFFICER | Early Career | GENEVA | 2026-12-31 | https://careers.un.org/job-openings?job-id=291095 | True |
-| United Nations Secretariat | LOGISTICS OFFICER | Early Career | PORT-AU-PRINCE | 2027-01-08 | https://careers.un.org/job-openings?job-id=291067 | True |
-| United Nations Secretariat | Programme Management Assistant | Early Career | LOME | 2027-01-08 | https://careers.un.org/job-openings?job-id=290631 | True |
-| United Nations Secretariat | SENIOR BENEFITS ASSISTANT | Early Career | NEW YORK | 2027-01-08 | https://careers.un.org/job-openings?job-id=290743 | True |
-| UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration) | Internship |  |  | https://unjobs.org/vacancies/1798185652039 | True |
-| UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development) | Internship |  |  | https://unjobs.org/vacancies/1798185651511 | True |
-| UNJobs Aggregator (HTML) | Internship: Grants Management - Education Cannot Wait (ECW), Geneva | Internship |  |  | https://unjobs.org/vacancies/1798174920000 | True |
-| UNJobs Aggregator (HTML) | Internship: Programme Development and Quality - Education Cannot Wait (ECW), Geneva | Internship |  |  | https://unjobs.org/vacancies/1798174919545 | True |
-| UNJobs Aggregator (HTML) | Local Interns (Roster) | Internship |  |  | https://unjobs.org/vacancies/1798174893502 | True |
+| Impactpool | Couples Curriculum Development Consultant IRC - International Rescue Committee Remote | Somalia Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255761 | True |
+| Impactpool | Economic Affairs Officer UNDESA - United Nations Department of Economic and Social Affairs New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255745 | True |
+| Impactpool | Housing & Logistics Coordinator IRC - International Rescue Committee Richmond | Charlottesville Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255759 | True |
+| Impactpool | INTERN - AUXILIAR DE COMUNICACIÓN DIGITAL GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255742 | True |
+| Impactpool | INTERN - AUXILIAR DE COMUNICACIÓN, DISEÑO GRÁFICO GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255738 | True |
+| Impactpool | Middle School Alliance (MSA) Program Assistant IRC - International Rescue Committee Richmond Junior - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1255758 | True |
+| Impactpool | New job: Job Developer IRC - International Rescue Committee Dallas Junior - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1255765 | True |
+| Impactpool | Self-Managed Care Training Materials Consultant IRC - International Rescue Committee Remote | South Sudan Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255760 | True |
+| Impactpool | Senior Program Manager, PST UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Remote | Chapel Hill Senior | Internship |  |  | https://www.impactpool.org/jobs/1255736 | True |
+| Impactpool | Social Affairs Intern UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Santiago Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255746 | True |
+| UNFPA | Chief, Supply Chain Management Unit, Copenhagen, D-1 | Early Career |  |  | https://www.unfpa.org/jobs/chief-supply-chain-management-unit-copenhagen-d-1 | True |
+| UNFPA | National Operations Analyst, Aden, Yemen, NOB | Early Career |  |  | https://www.unfpa.org/jobs/national-operations-analyst-aden-yemen-nob | True |
+| UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration) | Internship |  |  | https://unjobs.org/vacancies/1798272048446 | True |
+| UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development) | Internship |  |  | https://unjobs.org/vacancies/1798272048874 | True |
 | African Development Bank | Internship Programme | Internship |  |  | https://afdb.jobs2web.com/en/careers/internship-programme | False |
 | African Development Bank | Internship programme | Internship |  |  | https://afdb.jobs2web.com/en/careers/internship-programme | False |
 | African Development Bank | Young Professionals Program | Young Professionals |  |  | https://afdb.jobs2web.com/en/about-us/careers/young-professionals-program-ypp | False |
@@ -2089,6 +2070,7 @@
 | Globaljobs | Research Associate, China Program | Early Career |  |  | https://www.globaljobs.org/jobs/51030-washington-dc-the-henry-l-stimson-center-research-associate-china-program | False |
 | Globaljobs | Research Associate, Latin America Studies | Early Career |  |  | https://www.globaljobs.org/jobs/50075-new-york-council-on-foreign-relations-research-associate-latin-america-studies | False |
 | Globaljobs | Research Associate, Nonproliferation and Export Controls | Early Career |  |  | https://www.globaljobs.org/jobs/52058-washington-dc-wisconsin-project-on-nuclear-arms-control-research-associate-nonproliferation-and-export-controls | False |
+| Globaljobs | Research Consultant | Early Career |  |  | https://www.globaljobs.org/jobs/52484-washington-dc-felyri-consulting-limited-research-consultant | False |
 | Globaljobs | Research Consultant | Early Career |  |  | https://www.globaljobs.org/jobs/52484-new-york-felyri-consulting-limited-research-consultant | False |
 | Globaljobs | Research Engagement Manager | Early Career |  |  | https://www.globaljobs.org/jobs/50610-new-york-ergo-research-engagement-manager | False |
 | Globaljobs | Research Fellow | Early Career |  |  | https://www.globaljobs.org/jobs/50537-new-york-10a-labs-research-fellow | False |
@@ -4566,6 +4548,7 @@
 | Impactpool | New job: Country Director IRC - International Rescue Committee N'Djamena Executive | Internship |  |  | https://www.impactpool.org/jobs/1248003 | False |
 | Impactpool | New job: Country Director – Lebanon (International) – Re-advertisement Geneva Call Beirut Country Director | Internship |  |  | https://www.impactpool.org/jobs/1254969 | False |
 | Impactpool | New job: Country Representative - Korea IRRI - International Rice Research Institute Jeonju Executive | Internship |  |  | https://www.impactpool.org/jobs/1252266 | False |
+| Impactpool | New job: Couples Curriculum Development Consultant IRC - International Rescue Committee Remote | Somalia Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255761 | False |
 | Impactpool | New job: Crime Prevention and Criminal Justice Officer (Temporary) UNODC - United Nations Office on Drugs and Crime Vienna P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246212 | False |
 | Impactpool | New job: CTCN Internship Mitigation Support UNEP - United Nations Environment Programme Copenhagen Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1246223 | False |
 | Impactpool | New job: Cultural Mediator (Arabic), IPO IOM - International Organization for Migration Dublin GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1248311 | False |
@@ -4577,6 +4560,7 @@
 | Impactpool | New job: Data & Digital Innovation Analyst [Open to Tier 0, 1 & 2 applicants] UNDP - United Nations Development Programme Seoul IPSA-8, International Personnel Services Agreement - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1249082 | False |
 | Impactpool | New job: Data Analyst WHO - World Health Organization Geneva P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1240211 | False |
 | Impactpool | New job: Data analytics internship in the UPR Branch UN OHCHR - Office of the High Commissioner for Human Rights Geneva Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1245469 | False |
+| Impactpool | New job: Data and Platform Manager IUCN - International Union for Conservation of Nature New Delhi P2 | Internship |  |  | https://www.impactpool.org/jobs/1255732 | False |
 | Impactpool | New job: Data Specialist UN RCO - United Nations Resident Coordinator's Office Addis Ababa P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246228 | False |
 | Impactpool | New job: Data Specialist UN RCO - United Nations Resident Coordinator's Office New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1250096 | False |
 | Impactpool | New job: Data Specialist UN RCO - United Nations Resident Coordinator's Office Pohnpei P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1248858 | False |
@@ -4631,6 +4615,7 @@
 | Impactpool | New job: Economic Affairs Intern UNDESA - United Nations Department of Economic and Social Affairs New York City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1246775 | False |
 | Impactpool | New job: Economic Affairs Intern UNDESA - United Nations Department of Economic and Social Affairs New York City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1245489 | False |
 | Impactpool | New job: Economic Affairs Intern UNECA - United Nations Economic Commission for Africa Addis Ababa Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1238705 | False |
+| Impactpool | New job: Economic Affairs Officer UNDESA - United Nations Department of Economic and Social Affairs New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255745 | False |
 | Impactpool | New job: ECONOMIC AFFAIRS OFFICER UNECE - United Nations Economic Commission for Europe Geneva P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1254235 | False |
 | Impactpool | New job: Economic Affairs Officer UNOHRLLS - United Nations Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1239922 | False |
 | Impactpool | New job: Economic and Policy Analyst UNV - United Nations Volunteers China Internship | Internship |  |  | https://www.impactpool.org/jobs/1240424 | False |
@@ -4755,6 +4740,7 @@
 | Impactpool | New job: Health Cluster Coordinator WHO - World Health Organization Mogadishu P-5, International Professional - Internationally recruited position - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1245414 | False |
 | Impactpool | New job: Health Information Systems Officer WHO - World Health Organization Tripoli P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1253343 | False |
 | Impactpool | New job: Health Officer IRC - International Rescue Committee Al-Dhalee Junior - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1247293 | False |
+| Impactpool | New job: Housing & Logistics Coordinator IRC - International Rescue Committee Richmond | Charlottesville Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255759 | False |
 | Impactpool | New job: Housing Specialist IRC - International Rescue Committee Remote | Seattle Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1248001 | False |
 | Impactpool | New job: HR Intern - Talent Development, Communication and Outreach UN DMSPC - Department of Management Strategy, Policy and Compliance New York City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255627 | False |
 | Impactpool | New job: HR Intern – Personnel Records Digitization IOM - International Organization for Migration Ankara UG - Ungraded | Internship |  |  | https://www.impactpool.org/jobs/1250987 | False |
@@ -4767,6 +4753,7 @@
 | Impactpool | New job: Human Resources Officer IRC - International Rescue Committee Kanchanaburi | Mae Sot | Mae Hong Son | Ratchaburi | Bangkok Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1249882 | False |
 | Impactpool | New job: Human Resources Specialist (Policy), HR ICAO - International Civil Aviation Organization Montreal P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1240003 | False |
 | Impactpool | New job: Human Resources Specialist (Recruitment & Talent Outreach) ICAO - International Civil Aviation Organization Montreal P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246747 | False |
+| Impactpool | New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255731 | False |
 | Impactpool | New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-3, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1255623 | False |
 | Impactpool | New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights Geneva P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1247522 | False |
 | Impactpool | New job: HUMAN RIGHTS OFFICER (TJO) UN OHCHR - Office of the High Commissioner for Human Rights New York City P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1254556 | False |
@@ -4823,6 +4810,8 @@
 | Impactpool | New job: Intern - Administrative Issues CEB - Council of Europe Development Bank Remote | Paris Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243834 | False |
 | Impactpool | New job: Intern - Americas and Indigenous issues (2 positions) SCAD - The Security Council Affairs Division New York City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255414 | False |
 | Impactpool | New job: Intern - Americas and Indigenous issues (2 positions) UNDPPA-DPO - United Nations Departments of Political and Peacebuilding Affairs and Peace Operations New York City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255401 | False |
+| Impactpool | New job: INTERN - AUXILIAR DE COMUNICACIÓN DIGITAL GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255742 | False |
+| Impactpool | New job: INTERN - AUXILIAR DE COMUNICACIÓN, DISEÑO GRÁFICO GUATEMALA UN RCO - United Nations Resident Coordinator's Office Guatemala City Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255738 | False |
 | Impactpool | New job: Intern - Business process and AI innovation / Stagiaire - processus métier et de l'innovation IA CEB - Council of Europe Development Bank Remote | Paris Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243840 | False |
 | Impactpool | New job: Intern - Corporate Responsibility / Stagiaire - Responsabilité d'Entreprise CEB - Council of Europe Development Bank Remote | Paris Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243841 | False |
 | Impactpool | New job: Intern - Corporate Services CEB - Council of Europe Development Bank Remote | Paris Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243839 | False |
@@ -4964,6 +4953,7 @@
 | Impactpool | New job: Member: UNOPS Youth Engagement Platform UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1254883 | False |
 | Impactpool | New job: Membership Officer IUCN - International Union for Conservation of Nature Suva P1 | Internship |  |  | https://www.impactpool.org/jobs/1249898 | False |
 | Impactpool | New job: MHPSS Response Officer (Assisted Voluntary Return (AVR)) (P) IOM - International Organization for Migration Kigali P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1246780 | False |
+| Impactpool | New job: Middle School Alliance (MSA) Program Assistant IRC - International Rescue Committee Richmond Junior - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1255758 | False |
 | Impactpool | New job: Middle School Alliance Intern - Spring 2027 IRC - International Rescue Committee Richmond Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1249327 | False |
 | Impactpool | New job: Migrant Protection Officer (Assisted Voluntary Return (AVR)/ Case Management)) (P) IOM - International Organization for Migration Bangui P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1248057 | False |
 | Impactpool | New job: Migration Health Nurse IOM - International Organization for Migration Sfax GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1240665 | False |
@@ -5292,6 +5282,7 @@
 | Impactpool | New job: Researcher - Waste, Wastewater and Circular Economy IIASA - International Institute for Applied Systems Analysis Remote | Vienna | Laxenburg R1 | Internship |  |  | https://www.impactpool.org/jobs/1249605 | False |
 | Impactpool | New job: Resettlement & Youth Casework Intern (Spring 2027) IRC - International Rescue Committee Silver Spring Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243097 | False |
 | Impactpool | New job: Resettlement Case Management Intern ( Spring2027) IRC - International Rescue Committee Remote | Baltimore Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1243107 | False |
+| Impactpool | New job: Resident Advisor (CDOT) - FADM2 IMF - International Monetary Fund Bangkok A11, A12, A13, A14 - International Professional - Internationally recruited position | Internship |  |  | https://www.impactpool.org/jobs/1255733 | False |
 | Impactpool | New job: Resident Advisor (Real Sector Statistics Advisor, CCAMTAC) - STARE IMF - International Monetary Fund Remote | Nur-Sultan A11, A12, A13, A14 - International Professional - Internationally recruited position | Internship |  |  | https://www.impactpool.org/jobs/1247989 | False |
 | Impactpool | New job: Resident Advisor on Financial Market Infrastructures (FMIs) (AFRITAC East, Tanzania) MCMTA IMF - International Monetary Fund Dar es Salaam A11, A12, A13, A14 - International Professional - Internationally recruited position | Internship |  |  | https://www.impactpool.org/jobs/1246730 | False |
 | Impactpool | New job: Resident Advisor on Monetary and Foreign Exchange Market Operations (CAPTAC-DR) (MCMTA) IMF - International Monetary Fund Guatemala City A11, A12, A13, A14 - International Professional - Internationally recruited position | Internship |  |  | https://www.impactpool.org/jobs/1249303 | False |
@@ -5324,6 +5315,7 @@
 | Impactpool | New job: Security Officer (temporary job opening) ICJ - International Court of Justice The Hague GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1254790 | False |
 | Impactpool | New job: Security Officer (temporary job opening) ICJ - International Court of Justice The Hague Mid | Internship |  |  | https://www.impactpool.org/jobs/1254818 | False |
 | Impactpool | New job: Seed Systems Specialist CIMMYT - International Maize and Wheat Improvement Center Nairobi Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1247979 | False |
+| Impactpool | New job: Self-Managed Care Training Materials Consultant IRC - International Rescue Committee Remote | South Sudan Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1255760 | False |
 | Impactpool | New job: Senior Accountant CIEL - Center for International Environmental Law Remote | Washington D.C. Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1251456 | False |
 | Impactpool | New job: Senior Admin & Finance Associate (National) IOM - International Organization for Migration Chuuk | Pohnpei GS-7, General Service - No need for Higher Education - Locally recruited position - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1252042 | False |
 | Impactpool | New job: Senior Administrative Assistant ILO - International Labour Organization Colombo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1254880 | False |
@@ -5378,6 +5370,7 @@
 | Impactpool | New job: Senior Planning, Monitoring, Evaluation and Learning Officer IFRC - International Federation of Red Cross and Red Crescent Societies Remote | Kyiv National Staff | Internship |  |  | https://www.impactpool.org/jobs/1247991 | False |
 | Impactpool | New job: Senior Procurement Manager (IP4) ICMPD - International Centre for Migration Policy Development Vienna IP4, International Professional 4 - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246237 | False |
 | Impactpool | New job: SENIOR PROCUREMENT OFFICER IRC - International Rescue Committee Bunia Senior - Senior level | Internship |  |  | https://www.impactpool.org/jobs/1246506 | False |
+| Impactpool | New job: Senior Program Manager, PST UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Remote | Chapel Hill Senior | Internship |  |  | https://www.impactpool.org/jobs/1255736 | False |
 | Impactpool | New job: Senior Programme Coordinator (Identity and Border Management (IBM)) (P) IOM - International Organization for Migration Suva P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1254561 | False |
 | Impactpool | New job: Senior Programme Coordinator (Transition and Recovery) (P) IOM - International Organization for Migration Mogadishu P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1254865 | False |
 | Impactpool | New job: Senior Programme Coordinator, USRAP Risk and Compliance (P) IOM - International Organization for Migration Washington D.C. P-4, International Professional - Internationally recruited position - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1246478 | False |
@@ -5407,6 +5400,7 @@
 | Impactpool | New job: ServiceNow Developer IRC - International Rescue Committee New Delhi Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1250112 | False |
 | Impactpool | New job: Site Management Support Officer (P) IOM - International Organization for Migration Amman P-2, International Professional - Internationally recruited position - Junior level | Internship |  |  | https://www.impactpool.org/jobs/1254568 | False |
 | Impactpool | New job: SME Integrity Data Collection, Assessment and Training Materials Transparency International Remote Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1242038 | False |
+| Impactpool | New job: Social Affairs Intern UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Santiago Internship - Internship | Internship |  |  | https://www.impactpool.org/jobs/1255746 | False |
 | Impactpool | New job: Social Worker COE - Council of Europe Strasbourg B3 -Junior/Mid-Level - Support staff - International recruitment - Administrative support | Internship |  |  | https://www.impactpool.org/jobs/1245468 | False |
 | Impactpool | New job: South Sudan country-level consultancy for Risk Mapping and Analysis IRC - International Rescue Committee Juba Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1241121 | False |
 | Impactpool | New job: Specialist - Project Coordination IRRI - International Rice Research Institute India Mid - Mid level | Internship |  |  | https://www.impactpool.org/jobs/1245959 | False |
@@ -6939,6 +6933,7 @@
 | ReliefWeb Aggregator | Junior Data analyst | Internship |  |  | https://reliefweb.int/job/4240086/junior-data-analyst | False |
 | ReliefWeb Aggregator | Junior Professional Officer / Associate Scientific Officer, Early Warning Services (South Korean nationals) | Internship |  |  | https://reliefweb.int/job/4217005/junior-professional-officer-associate-scientific-officer-early-warning-services-south-korean-nationals | False |
 | ReliefWeb Aggregator | Learning and Development Intern | Internship |  |  | https://reliefweb.int/job/4242451/learning-and-development-intern | False |
+| ReliefWeb Aggregator | MEAL Intern_Nairobi | Internship |  |  | https://reliefweb.int/job/4244378/meal-internnairobi | False |
 | ReliefWeb Aggregator | MG 129 – Consultant international : formation de l’ANFA à la modélisation MINIMOD | Internship |  |  | https://reliefweb.int/job/4239759/mg-129-consultant-international-formation-de-lanfa-la-modelisation-minimod | False |
 | ReliefWeb Aggregator | Operations Analyst – Junior Mentor | Early Career |  |  | https://reliefweb.int/job/4211374/operations-analyst-junior-mentor | False |
 | ReliefWeb Aggregator | OUTREACH WORKER DIKWA, MONGUNO, MAGUMERI, AND MAIDUGURI (INTERNAL ONLY) | Internship |  |  | https://reliefweb.int/job/4209278/outreach-worker-dikwa-monguno-magumeri-and-maiduguri-internal-only | False |
@@ -7051,6 +7046,7 @@
 | UN Women | Job Title Analista de Ciência de Dados (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-8 Apply by Nov-13-26 Agency UNDP Location Brasilia, Brazil | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/36821 | False |
 | UN Women | Job Title Analista de Ciência de Dados (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-8 Apply by Oct-1-26 Agency UNDP Location Brasilia, Brazil | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/36821 | False |
 | UN Women | Job Title Analista de Ciência de Dados (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-8 Apply by Sep-24-26 Agency UNDP Location Brasilia, Brazil | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/36821 | False |
+| UN Women | Job Title Analista de Clima de Negocios (Abierto a candidatos internos y externos) Post level NPSA-8 Apply by Jan-10-27 Agency UNDP Location Tegucigalpa, Honduras | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38817 | False |
 | UN Women | Job Title Analista de Comunicación Estratégica para Cooperación Internacional y Relaciones Institucionales Post level NPSA-8 Apply by Dec-17-26 Agency UNDP Location Mexico | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38556 | False |
 | UN Women | Job Title Analista de Comunicación Estratégica para Cooperación Internacional y Relaciones Institucionales Post level NPSA-8 Apply by Dec-24-26 Agency UNDP Location Mexico | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38556 | False |
 | UN Women | Job Title Analista de Comunicação (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-8 Apply by May-12-26 Agency UNDP Location Brasilia, Brazil | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/33765 | False |
@@ -7510,6 +7506,7 @@
 | UN Women | Job Title Finance Associate [Open to internal and external applicants] Post level G7 Apply by Sep-2-26 Agency UNDP Location Kuala Lumpur, Malaysia | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/36204 | False |
 | UN Women | Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-6 Apply by Jul-12-26 Agency UNDP Location Kuala Lumpur, Malaysia | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/34705 | False |
 | UN Women | Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-14-26 Agency UNDP Location Ashkhabad, Turkmenistan | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343 | False |
+| UN Women | Job Title Finance Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Jan-7-27 Agency UNDP Location Ashkhabad, Turkmenistan | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343 | False |
 | UN Women | Job Title Finance Associate [Ouvert aux Candidats internes & externes] Post level G7 Apply by Aug-12-26 Agency UNDP Location Burundi | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/34335 | False |
 | UN Women | Job Title Finance Associate-[Open to internal and external applicants] Post level G7 Apply by Apr-10-26 Agency UNDP Location Madrid, Spain | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/32914 | False |
 | UN Women | Job Title Finance Intern Post level IN Apply by Jun-7-26 Agency UNDP Location Beijing, China | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/34534 | False |
@@ -8108,6 +8105,7 @@
 | UN Women | Job Title Project Manager – SDG Finance [Open to internal and external applicants] Post level NPSA-9 Apply by Oct-19-26 Agency UNDP Location Chisinau, Moldova | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37152 | False |
 | UN Women | Job Title Project Manager, Kanifing Mayors Challenge (Open to internal and external applicants) Post level NPSA-11 Apply by Apr-24-26 Agency UNDP Location Banjul, Gambia | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/33434 | False |
 | UN Women | Job Title Project Manager- Health infrastructures Post level NPSA-10 Apply by Mar-10-26 Agency UNDP Location Damascus, Syrian Arab Republic | Early Career |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/32150 | False |
+| UN Women | Job Title Project Monitoring Associate [Open to internal and external applicants] Post level NPSA-7 Apply by Dec-31-26 Agency UNDP Location Skopje, North Macedonia | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38813 | False |
 | UN Women | Job Title Project Monitoring, Evaluation and Reporting Analyst [Open to internal and external applicants] Post level NPSA-9 Apply by Oct-24-26 Agency UNDP Location Islamabad, Pakistan | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37326 | False |
 | UN Women | Job Title Project Officer (Open to Internal & External Applicants) Post level NPSA-9 Apply by Aug-27-26 Agency UNDP Location New Delhi, India | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/36112 | False |
 | UN Women | Job Title Project Officer (Open to Internal and External applicants) Post level NPSA-9 Apply by May-12-26 Agency UNDP Location Cape Town, South Africa | Internship |  |  | https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/33972 | False |
@@ -9059,6 +9057,7 @@
 | UNDP | Project Manager – Open-Source Programme Office (OSPO) [Open to internal and external applicants] | Internship | Port of Spain, Trinidad and Tobago | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=32912;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Manager – SDG Finance [Open to internal and external applicants] | Internship | Chisinau, Republic of Moldova | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37152;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Manager, Kanifing Mayors Challenge (Open to internal and external applicants) | Internship | Banjul, Gambia | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=33434;pCalledFrom=FUSESHELL | False |
+| UNDP | Project Monitoring Associate [Open to internal and external applicants] | Internship | Skopje, North Macedonia | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38813;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Monitoring, Evaluation and Reporting Analyst  [Open to internal and external applicants] | Internship | Islamabad, Pakistan | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37326;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Officer (Open to Internal & External Applicants) | Internship | New Delhi, India | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=36112;pCalledFrom=FUSESHELL | False |
 | UNDP | Project Officer (Open to internal and external applicants) | Internship | Papua New Guinea | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=34972;pCalledFrom=FUSESHELL | False |
@@ -9134,6 +9133,7 @@
 | UNDP | SDG Finance and Private Sector Development Research Intern - 36124 (Home Based) | Internship | Istanbul, Türkiye | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=36124;pCalledFrom=FUSESHELL | False |
 | UNDP | Security Analysis and Operations Intern | Internship | Panama City, Panama | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38337;pCalledFrom=FUSESHELL | False |
 | UNDP | Security Analyst [Open to internal and external applicants] | Internship | Mogadiscio, Somalia | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38731;pCalledFrom=FUSESHELL | False |
+| UNDP | Security Assistant[ ouvert aux candidats internes & externes ] | Internship | Dakar, Senegal | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37791;pCalledFrom=FUSESHELL | False |
 | UNDP | Security Associate [Open to Internal & External Applicants] | Internship | Jakarta Pusat, Indonesia | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37718;pCalledFrom=FUSESHELL | False |
 | UNDP | Security Information and Operations Center Assistant [Open to internal and external applicants] | Internship | Baghdad, Iraq | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=33037;pCalledFrom=FUSESHELL | False |
 | UNDP | Security Officer (Open to Internal and External Applicants) | Internship | Dhaka, Bangladesh | None | https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=37221;pCalledFrom=FUSESHELL | False |
@@ -10818,6 +10818,8 @@
 | UNICEF | Internship Digital Public Goods (DPGs) Oky and RapidPro & AI, DID Valencia, Spain, 3-4 months, Hybrid preferred (to be agreed) | Internship |  |  | https://jobs.unicef.org/jobs/internship-digital-public-goods-dpgs-oky-and-rapidpro-ai-did-valencia-spain-3-4-months-hybrid-preferred-to-be-agreed-spain-valencia | False |
 | UNICEF | Internship programme | Internship |  |  | https://www.unicef.org/careers/internships | False |
 | UNICEF | Internship programme | Internship |  |  | https://jobs.unicef.org/en-us/listing/ | False |
+| UNICEF | Internship: Grants Management - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597803 | Internship |  |  | https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland | False |
+| UNICEF | Internship: Programme Development and Quality - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597802 | Internship |  |  | https://jobs.unicef.org/jobs/internship-programme-development-and-quality-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597802-switzerland | False |
 | UNICEF | Investigation Manager, P-4, Fixed Term Position, Office of Internal Audit & Investigation, O/P Budapest, Hungary #00111349 | Internship |  |  | https://jobs.unicef.org/jobs/investigation-manager-p-4-fixed-term-position-office-of-internal-audit-investigation-o-p-budapest-hungary-00111349-hungary | False |
 | UNICEF | Investigation Officer (P-2), FT, #00086112, Office of Internal Audit & Investigation, Internal Audit & Investigation, O/P Budapest | Internship |  |  | https://jobs.unicef.org/jobs/investigation-officer-p-2-ft-00086112-office-of-internal-audit-investigation-internal-audit-investigation-o-p-budapest-hungary | False |
 | UNICEF | Legal Specialist in Child Online Protection (regulatory framework and justice-sector capacity, technical support to MINICT) – Individual Consultant (National - only) Kigali, Rwanda, 11 months #597024 | Internship |  |  | https://jobs.unicef.org/jobs/legal-specialist-in-child-online-protection-regulatory-framework-and-justice-sector-capacity-technical-support-to-minict-individual-consultant-national-only-kigali-rwanda-11-months-597024-rwa | False |
@@ -11047,6 +11049,7 @@
 | United Nations Secretariat | Business Development Facilitator | Early Career | OTHER | 2026-08-06 | https://careers.un.org/job-openings?job-id=280662 | False |
 | United Nations Secretariat | Camp and Community Services Officer | Early Career | NABLUS | 2026-09-17 | https://careers.un.org/job-openings?job-id=283865 | False |
 | United Nations Secretariat | Camp and Community Services Officer | Early Career | Tripoli | 2026-06-08 | https://careers.un.org/job-openings?job-id=275736 | False |
+| United Nations Secretariat | CARPENTER | Early Career | BRINDISI | 2027-01-23 | https://careers.un.org/job-openings?job-id=290094 | False |
 | United Nations Secretariat | CARPENTER | Early Career | NEW YORK | 2026-12-13 | https://careers.un.org/job-openings?job-id=287812 | False |
 | United Nations Secretariat | CHANGE AND PROJECT MANAGEMENT OFFICER | Early Career | NEW YORK | 2026-11-30 | https://careers.un.org/job-openings?job-id=286627 | False |
 | United Nations Secretariat | Chef TC | Early Career | Sidon | 2026-12-30 | https://careers.un.org/job-openings?job-id=290071 | False |
@@ -11249,6 +11252,7 @@
 | United Nations Secretariat | DRUG CONTROL AND CRIME PREVENTION OFFICER | Early Career | VIENNA | 2026-08-16 | https://careers.un.org/job-openings?job-id=279724 | False |
 | United Nations Secretariat | DRUG CONTROL AND CRIME PREVENTION OFFICER | Early Career | PRETORIA | 2026-03-19 | https://careers.un.org/job-openings?job-id=273943 | False |
 | United Nations Secretariat | ECONOMIC AFFAIRS ASSISTANT | Early Career | BOGOTA | 2026-11-17 | https://careers.un.org/job-openings?job-id=288055 | False |
+| United Nations Secretariat | ECONOMIC AFFAIRS OFFICER | Early Career | NEW YORK | 2027-01-23 | https://careers.un.org/job-openings?job-id=290144 | False |
 | United Nations Secretariat | ECONOMIC AFFAIRS OFFICER | Early Career | GENEVA | 2027-01-25 | https://careers.un.org/job-openings?job-id=288585 | False |
 | United Nations Secretariat | ECONOMIC AFFAIRS OFFICER | Early Career | SANTIAGO | 2027-01-01 | https://careers.un.org/job-openings?job-id=288438 | False |
 | United Nations Secretariat | ECONOMIC AFFAIRS OFFICER | Early Career | NEW YORK | 2027-01-01 | https://careers.un.org/job-openings?job-id=287058 | False |
@@ -11383,6 +11387,7 @@
 | United Nations Secretariat | HEATING, VENTILATION AND A/C TECHNICIAN | Early Career | NEW YORK | 2026-11-07 | https://careers.un.org/job-openings?job-id=286725 | False |
 | United Nations Secretariat | HEATING, VENTILATION AND A/C TECHNICIAN | Early Career | NEW YORK | 2026-06-28 | https://careers.un.org/job-openings?job-id=274863 | False |
 | United Nations Secretariat | HEAVY VEHICLE OPERATOR | Early Career | PORT-AU-PRINCE - LOCAL | 2026-03-22 | https://careers.un.org/job-openings?job-id=274224 | False |
+| United Nations Secretariat | HUMAN RESOURCES ASSISTANT | Early Career | NEW YORK | 2027-01-08 | https://careers.un.org/job-openings?job-id=291065 | False |
 | United Nations Secretariat | HUMAN RESOURCES ASSISTANT | Early Career | NAIROBI | 2026-11-12 | https://careers.un.org/job-openings?job-id=287228 | False |
 | United Nations Secretariat | HUMAN RESOURCES ASSISTANT | Early Career | BONN | 2026-11-03 | https://careers.un.org/job-openings?job-id=284449 | False |
 | United Nations Secretariat | HUMAN RESOURCES ASSISTANT | Early Career | NAIROBI | 2026-11-15 | https://careers.un.org/job-openings?job-id=286436 | False |
@@ -11425,6 +11430,7 @@
 | United Nations Secretariat | HUMAN RIGHTS ASSISTANT | Early Career | HERAT | 2026-09-13 | https://careers.un.org/job-openings?job-id=283850 | False |
 | United Nations Secretariat | HUMAN RIGHTS ASSISTANT | Early Career | KABUL | 2026-06-07 | https://careers.un.org/job-openings?job-id=278095 | False |
 | United Nations Secretariat | HUMAN RIGHTS ASSISTANT | Early Career | ADDIS ABABA | 2026-05-08 | https://careers.un.org/job-openings?job-id=276701 | False |
+| United Nations Secretariat | HUMAN RIGHTS OFFICER | Early Career | GENEVA | 2026-12-31 | https://careers.un.org/job-openings?job-id=291095 | False |
 | United Nations Secretariat | HUMAN RIGHTS OFFICER | Early Career | GENEVA | 2026-12-25 | https://careers.un.org/job-openings?job-id=290713 | False |
 | United Nations Secretariat | HUMAN RIGHTS OFFICER | Early Career | GENEVA | 2026-12-23 | https://careers.un.org/job-openings?job-id=290580 | False |
 | United Nations Secretariat | HUMAN RIGHTS OFFICER | Early Career | GENEVA | 2027-01-29 | https://careers.un.org/job-openings?job-id=289134 | False |
@@ -11582,6 +11588,7 @@
 | United Nations Secretariat | Light Vehicle Driver | Early Career | ISLAMABAD | 2026-05-18 | https://careers.un.org/job-openings?job-id=276796 | False |
 | United Nations Secretariat | LOGISTICS ASSISTANT | Early Career | ABYEI | 2026-12-03 | https://careers.un.org/job-openings?job-id=289132 | False |
 | United Nations Secretariat | LOGISTICS ASSISTANT | Early Career | PORT-AU-PRINCE - LOCAL | 2026-10-02 | https://careers.un.org/job-openings?job-id=285303 | False |
+| United Nations Secretariat | LOGISTICS OFFICER | Early Career | PORT-AU-PRINCE | 2027-01-08 | https://careers.un.org/job-openings?job-id=291067 | False |
 | United Nations Secretariat | LOGISTICS OFFICER | Early Career | ABYEI | 2026-12-03 | https://careers.un.org/job-openings?job-id=289125 | False |
 | United Nations Secretariat | LOGISTICS OFFICER | Early Career | NEW YORK | 2027-01-04 | https://careers.un.org/job-openings?job-id=287343 | False |
 | United Nations Secretariat | LOGISTICS OFFICER | Early Career | NEW YORK | 2026-08-22 | https://careers.un.org/job-openings?job-id=281633 | False |
@@ -11680,6 +11687,7 @@
 | United Nations Secretariat | PROGRAMME BUDGET OFFICER | Early Career | NEW YORK | 2026-11-11 | https://careers.un.org/job-openings?job-id=286578 | False |
 | United Nations Secretariat | PROGRAMME BUDGET OFFICER | Early Career | NEW YORK | 2026-09-11 | https://careers.un.org/job-openings?job-id=283144 | False |
 | United Nations Secretariat | PROGRAMME BUDGET OFFICER | Early Career | NEW YORK | 2026-06-29 | https://careers.un.org/job-openings?job-id=279466 | False |
+| United Nations Secretariat | Programme Management Assistant | Early Career | LOME | 2027-01-08 | https://careers.un.org/job-openings?job-id=290631 | False |
 | United Nations Secretariat | Programme Management Assistant | Early Career | VALENCIA | 2026-12-30 | https://careers.un.org/job-openings?job-id=287142 | False |
 | United Nations Secretariat | Programme Management Assistant | Early Career | NEW YORK | 2026-12-23 | https://careers.un.org/job-openings?job-id=290057 | False |
 | United Nations Secretariat | Programme Management Assistant | Early Career | BELGRADE | 2026-12-30 | https://careers.un.org/job-openings?job-id=290239 | False |
@@ -11872,6 +11880,7 @@
 | United Nations Secretariat | SENIOR ADMINISTRATIVE OFFICER | Early Career | BERN | 2026-07-23 | https://careers.un.org/job-openings?job-id=279054 | False |
 | United Nations Secretariat | SENIOR ADMINISTRATIVE OFFICER | Early Career | NAIROBI | 2026-04-16 | https://careers.un.org/job-openings?job-id=273425 | False |
 | United Nations Secretariat | SENIOR ADMINISTRATIVE OFFICER | Early Career | PORT-AU-PRINCE | 2026-04-02 | https://careers.un.org/job-openings?job-id=274712 | False |
+| United Nations Secretariat | SENIOR BENEFITS ASSISTANT | Early Career | NEW YORK | 2027-01-08 | https://careers.un.org/job-openings?job-id=290743 | False |
 | United Nations Secretariat | SENIOR BENEFITS ASSISTANT | Early Career | NEW YORK | 2026-06-25 | https://careers.un.org/job-openings?job-id=277489 | False |
 | United Nations Secretariat | SENIOR BENEFITS ASSISTANT | Early Career | NEW YORK | 2026-05-29 | https://careers.un.org/job-openings?job-id=266780 | False |
 | United Nations Secretariat | Senior Budget Assistant | Early Career | KINGSTON | 2026-05-20 | https://careers.un.org/job-openings?job-id=276204 | False |
@@ -12412,10 +12421,12 @@
 | UNJobs Aggregator (HTML) | International Communications Specialist, Accra, Ghana | Internship |  |  | https://unjobs.org/vacancies/1775828689674 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Circular Economy Expert), Bangkok, Thailand | Internship |  |  | https://unjobs.org/vacancies/1781905754589 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Marine Monitoring Systems for Strategic Development Plan) (SSA) | Internship |  |  | https://unjobs.org/vacancies/1782776442144 | False |
+| UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration) | Internship |  |  | https://unjobs.org/vacancies/1798185652039 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration) | Internship |  |  | https://unjobs.org/vacancies/1798012844991 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration) | Internship |  |  | https://unjobs.org/vacancies/1797840042562 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration), Beijing | Internship |  |  | https://unjobs.org/vacancies/1798099244281 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Open edX and Google Earth Engine Integration), Beijing | Internship |  |  | https://unjobs.org/vacancies/1797926445240 | False |
+| UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development) | Internship |  |  | https://unjobs.org/vacancies/1798185651511 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development) | Internship |  |  | https://unjobs.org/vacancies/1798012845478 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development) | Internship |  |  | https://unjobs.org/vacancies/1797840042940 | False |
 | UNJobs Aggregator (HTML) | International Consultant (Urban Heat Course Content Development), Beijing | Internship |  |  | https://unjobs.org/vacancies/1798099244760 | False |
@@ -12573,12 +12584,14 @@
 | UNJobs Aggregator (HTML) | INTERNSHIP: Governing Bodies Secretariat | Internship |  |  | https://unjobs.org/vacancies/1796624436125 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Governing Bodies Secretariat, Multiple | Internship |  |  | https://unjobs.org/vacancies/1782852807185 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Governing Bodies Secretariat, Multiple | Internship |  |  | https://unjobs.org/vacancies/1775504939021 | False |
+| UNJobs Aggregator (HTML) | Internship: Grants Management - Education Cannot Wait (ECW), Geneva | Internship |  |  | https://unjobs.org/vacancies/1798174920000 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Intergovernmental Oceanographic Commission | Internship |  |  | https://unjobs.org/vacancies/1796624437132 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Intergovernmental Oceanographic Commission, Multiple | Internship |  |  | https://unjobs.org/vacancies/1782852772544 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Intergovernmental Oceanographic Commission, Multiple | Internship |  |  | https://unjobs.org/vacancies/1775504907864 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Natural Science Sector, Multiple | Internship |  |  | https://unjobs.org/vacancies/1773686692054 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Office of the Director-General, Multiple | Internship |  |  | https://unjobs.org/vacancies/1778541940110 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Priority Africa and External Relations, Multiple | Internship |  |  | https://unjobs.org/vacancies/1778541886434 | False |
+| UNJobs Aggregator (HTML) | Internship: Programme Development and Quality - Education Cannot Wait (ECW), Geneva | Internship |  |  | https://unjobs.org/vacancies/1798174919545 | False |
 | UNJobs Aggregator (HTML) | INTERNSHIP: Social and Human Sciences, Multiple | Internship |  |  | https://unjobs.org/vacancies/1778541863768 | False |
 | UNJobs Aggregator (HTML) | Internships in the Finance and Corporate Services Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1774379009138 | False |
 | UNJobs Aggregator (HTML) | Internships in the Intellectual Property, Government Procurement and Competition Division, Geneva | Internship |  |  | https://unjobs.org/vacancies/1797052112229 | False |
@@ -12596,6 +12609,7 @@
 | UNJobs Aggregator (HTML) | Legal Trainee (Rechtsreferendar Wahlstation), Bonn, Germany | Traineeship |  |  | https://unjobs.org/vacancies/1778886582153 | False |
 | UNJobs Aggregator (HTML) | Legal Trainee (Rechtsreferendar Wahlstation), Bonn, Germany | Traineeship |  |  | https://unjobs.org/vacancies/1778280633181 | False |
 | UNJobs Aggregator (HTML) | Life Cycle Initiative Intern, Paris, France | Internship |  |  | https://unjobs.org/vacancies/1783503976577 | False |
+| UNJobs Aggregator (HTML) | Local Interns (Roster) | Internship |  |  | https://unjobs.org/vacancies/1798174893502 | False |
 | UNJobs Aggregator (HTML) | Management and Administration Intern | Internship |  |  | https://unjobs.org/vacancies/1797422447307 | False |
 | UNJobs Aggregator (HTML) | Marketing Intern, New York, United States | Internship |  |  | https://unjobs.org/vacancies/1778618453807 | False |
 | UNJobs Aggregator (HTML) | Mechanical Design Engineer (for internal and external candidates), hq amman | Internship |  |  | https://unjobs.org/vacancies/1785879618986 | False |
