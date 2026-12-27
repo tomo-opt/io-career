@@ -1,0 +1,48 @@
+[Organization] United Nations Secretariat
+[Position] PROPERTY MANAGEMENT ASSISTANT
+[Location] GOMA
+[Deadline] 2027-01-02
+[Link] https://careers.un.org/job-openings?job-id=291103
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] CLAIMS ASSISTANT
+[Location] KINSHASA
+[Deadline] 2027-01-02
+[Link] https://careers.un.org/job-openings?job-id=291090
+--------------------------------------------------
+[Organization] WFP
+[Position] Business Support Assistant, Programme SC4
+[Location] Ali Sabieh, Djibouti, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Ali-Sabieh-Djibouti-The-Republic-Of/Business-Support-Assistant--Programme-SC4_JR129468-1
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Open edX and Google Earth Engine Integration)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798358443702
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] International Consultant (Urban Heat Course Content Development)
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798358443194
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Intern, Special Procedures, Geneva
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798351250374
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern, Special Procedures UN OHCHR - Office of the High Commissioner for Human Rights Geneva Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255770
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Job Developer IRC - International Rescue Committee Dallas Junior - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255765
+--------------------------------------------------
