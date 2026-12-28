@@ -1,0 +1,126 @@
+[Organization] United Nations Secretariat
+[Position] Senior Medical Laboratory Technologist
+[Location] FO Jordan
+[Deadline] 2027-01-10
+[Link] https://careers.un.org/job-openings?job-id=291004
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Logistics And Administrative Assistant
+[Location] AMMAN
+[Deadline] 2027-01-10
+[Link] https://careers.un.org/job-openings?job-id=290948
+--------------------------------------------------
+[Organization] UNDP
+[Position] Economist [Open to internal and external applicants]
+[Location] Thimphu, Bhutan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38820;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Economist [Open to internal and external applicants] Post level NPSA-10 Apply by Jan-4-27 Agency UNDP Location Thimphu, Bhutan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38820
+--------------------------------------------------
+[Organization] WFP
+[Position] Logistics Assistant - SC5 - Amman
+[Location] Amman, Jordan, Hashemite Kingdom
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Amman-Jordan-Hashemite-Kingdom/Logistics-Assistant---SC5---Amman_JR129187-1
+--------------------------------------------------
+[Organization] WFP
+[Position] Communications & Operational Information Management Officer CST I - Tripoli, Libya
+[Location] Tripoli, Libya
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Tripoli-Libya/Communications---Operational-Information-Management-Officer-CST-I---Tripoli--Libya_JR129610
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Economist [Open to internal and external applicants], Thimphu
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798444849189
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Analyst – Energy Transition, MDTF ISA - International Solar Alliance New Delhi NO-A, National Professional Officer - Locally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255795
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Climate Policy & Finance Specialist, MDTF ISA - International Solar Alliance New Delhi NO-C, National Professional Officer - Locally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255794
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Specialist – Strategic Planning ISA - International Solar Alliance Gurugram | New Delhi NO-D, National Professional Officer - Locally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255793
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Strategy Analyst ISA - International Solar Alliance Gurugram | New Delhi NO-A, National Professional Officer - Locally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255792
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Country Gender, Social Inclusion and Dignified & Fulfilling Work Lead (Ethiopia based) ILRI - International Livestock Research Institute Addis Ababa HG18
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255790
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Regional Staff Health Manager (800232) ICRC - International Committee of the Red Cross Dakar C1
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255788
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Finance and Administrative Assistant ILO - International Labour Organization Male GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255787
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National Project Coordinator ILO - International Labour Organization Male NO-A, National Professional Officer - Locally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255785
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National Project Coordinator - NOA (DC) ILO - International Labour Organization Vavuniya NO-A, National Professional Officer - Locally recruited position - Junior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255784
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Programme Support Associate IBG IOM - International Organization for Migration Tripoli GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255779
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Associate (Capacity Building) IOM - International Organization for Migration Tripoli GS-5, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255778
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Logistics And Administrative Assistant at Procurement and Logistics Department- For Internal Candidates Only UNRWA - United Nations Relief and Works Agency for Palestinian Refugees Amman Grade 10 - Locally recruited area staff - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255777
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Medical Laboratory Technologist- For All Areas- For Internal Candidates Only UNRWA - United Nations Relief and Works Agency for Palestinian Refugees Jordan HL03
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255776
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Intern, Special Procedures UN OHCHR - Office of the High Commissioner for Human Rights Geneva Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1255770
+--------------------------------------------------
