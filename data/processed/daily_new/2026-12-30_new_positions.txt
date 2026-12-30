@@ -1,0 +1,198 @@
+[Organization] United Nations Secretariat
+[Position] DIRECTOR, ECONOMIC AFFAIRS
+[Location] NEW YORK
+[Deadline] 2027-02-12
+[Link] https://careers.un.org/job-openings?job-id=289446
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] BENEFITS OFFICER
+[Location] NEW YORK
+[Deadline] 2027-01-05
+[Link] https://careers.un.org/job-openings?job-id=290930
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] PROGRAMME MANAGEMENT OFFICER
+[Location] BONN
+[Deadline] 2027-01-28
+[Link] https://careers.un.org/job-openings?job-id=291259
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] PROGRAMME MANAGEMENT OFFICER
+[Location] BONN
+[Deadline] 2027-01-28
+[Link] https://careers.un.org/job-openings?job-id=291257
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] SENIOR PROGRAMME MANAGEMENT OFFICER
+[Location] BONN
+[Deadline] 2027-01-28
+[Link] https://careers.un.org/job-openings?job-id=291255
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] TEAM ASSISTANT
+[Location] GENEVA
+[Deadline] 2027-01-05
+[Link] https://careers.un.org/job-openings?job-id=291092
+--------------------------------------------------
+[Organization] UNDP
+[Position] UN Dispensary Physician [Open to internal and external applicants]
+[Location] Monrovia, Liberia
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38850;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Technical Officer (Modelling and Planning (NZNP) (Open to Internal and External Candidates)
+[Location] Port of Spain, Trinidad and Tobago
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38854;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title UN Dispensary Physician [Open to internal and external applicants] Post level NOC Apply by Jan-12-27 Agency UNDP Location Monrovia, Liberia
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38850
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Technical Officer (Modelling and Planning (NZNP) (Open to Internal and External Candidates) Post level NPSA-9 Apply by Jan-12-27 Agency UNDP Location Port of Spain, Trinidad and Tobago
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38854
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer - Resilience, NOA
+[Location] Fort-Dauphin, Madagascar, The Democratic
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Fort-Dauphin-Madagascar-The-Democratic/Programme-Policy-Officer---Resilience--NOA_JR129669
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer, NOB
+[Location] Fort-Dauphin, Madagascar, The Democratic
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Fort-Dauphin-Madagascar-The-Democratic/Programme-Policy-Officer--NOB_JR129671
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Associate (Gender / CFM) SC6
+[Location] Cotonou, Benin, The People's Rep.Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Cotonou-Benin-The-Peoples-RepOf/Programme-Associate--Gender---CFM--SC6_JR129646
+--------------------------------------------------
+[Organization] WFP
+[Position] International Consultant (CSP Coordinator) WAE)
+[Location] New Delhi, India, Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/New-Delhi-India-Republic-Of/International-Consultant--CSP-Coordinator--WAE-_JR129661
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Associate, SC L6
+[Location] Managua, Nicaragua, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Managua-Nicaragua-The-Republic-Of/Programme-Associate--SC-L6_JR129662
+--------------------------------------------------
+[Organization] WFP
+[Position] Logistics Officer
+[Location] Goma, Congo, The Dem. Rep.Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Goma-Congo-The-Dem-RepOf/Logistics-Officer_JR129648
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Foreign Direct Investment Policy Intern, Santiago
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798610446933
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern - Program Management UNHABITAT - United Nations Human Settlements Programme Islamabad Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256049
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Project Assistant (MECR) IOM - International Organization for Migration Colombo UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256048
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: National Referral Mechanism Consultant IOM - International Organization for Migration Phnom Penh UG - Ungraded
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256047
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INTERN - ADMINISTRATION UNJSPF - United Nations Joint Staff Pension Fund New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256045
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Political Affairs Intern UNDPPA-DPO - United Nations Departments of Political and Peacebuilding Affairs and Peace Operations New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256044
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Economic Affairs Internship UNOHRLLS - United Nations Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States Remote | New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256043
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Officer, Private Sector and Innovative Financing UNCCD - United Nations Convention to Combat Desertification Bonn P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256042
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INTERN - PROGRAMME MANAGEMENT, I UNDRR - United Nations Office for Disaster Risk Reduction Remote | Geneva Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256041
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Senior Programme Management Officer UNCCD - United Nations Convention to Combat Desertification Bonn P-5, International Professional - Internationally recruited position - Senior level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256040
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: DIRECTOR, ECONOMIC AFFAIRS UNDESA - United Nations Department of Economic and Social Affairs New York City D-2, Director - Internationally recruited position - Senior Executive level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256039
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Programme Officer Planning, Development & Implementation UNCCD - United Nations Convention to Combat Desertification Bonn P-4, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256038
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Intern - Programme Management UNDESA - United Nations Department of Economic and Social Affairs New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256037
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Foreign Direct Investment policy intern UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Remote | Santiago Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256034
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: BENEFITS OFFICER UNJSPF - United Nations Joint Staff Pension Fund New York City P-3, International Professional - Internationally recruited position - Mid level
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256032
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: People Senior Officer (Internal candidates only) UNOPS - United Nations Office for Project Services Remote ICS 09
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256031
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Executive Director, Center for Economic Opportunity IRC - International Rescue Committee Remote | United States Executive
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256022
+--------------------------------------------------
