@@ -1,0 +1,390 @@
+[Organization] United Nations Secretariat
+[Position] ASSOCIATE POLITICAL AFFAIRS OFFICER
+[Location] NEW YORK
+[Deadline] 2027-02-14
+[Link] https://careers.un.org/job-openings?job-id=290242
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Field Security Assistant
+[Location] DAMASCUS
+[Deadline] 2027-01-10
+[Link] https://careers.un.org/job-openings?job-id=291315
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Field Language Assistant
+[Location] TRIPOLI (LIBYA)
+[Deadline] 2027-01-15
+[Link] https://careers.un.org/job-openings?job-id=291322
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] Investigations Officer
+[Location] HQ Amman
+[Deadline] 2027-01-14
+[Link] https://careers.un.org/job-openings?job-id=290823
+--------------------------------------------------
+[Organization] United Nations Secretariat
+[Position] PROPERTY MANAGEMENT ASSISTANT
+[Location] BRINDISI
+[Deadline] 2027-01-30
+[Link] https://careers.un.org/job-openings?job-id=291210
+--------------------------------------------------
+[Organization] UNDP
+[Position] Policy Designer (Open to internal and external applicants)
+[Location] Thimphu, Bhutan
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38891;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Data Analyst (Nationals Only) [Open to internal and external applicants]
+[Location] Republic of Moldova
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38870;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNDP
+[Position] Analista Desenvolvedor(a) Backend (1 vaga) (Home Based) - [Open to internal and external applicants]
+[Location] Brasilia, Brazil
+[Deadline] None
+[Link] https://estm.fa.em2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_DETAILS_RESP&objKey=pRequisitionNo=38887;pCalledFrom=FUSESHELL
+--------------------------------------------------
+[Organization] UNICEF
+[Position] Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International
+[Location] 
+[Deadline] 
+[Link] https://jobs.unicef.org/jobs/research-and-policy-consultant-on-the-impact-of-evolving-means-and-methods-of-warfare-on-children-7-months-new-york-remote-with-travel-national-and-international-united-states-new-york
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Data Analyst (Nationals Only) [Open to internal and external applicants] Post level NPSA-8 Apply by Jan-14-27 Agency UNDP Location Moldova
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38870
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Policy Designer (Open to internal and external applicants) Post level NPSA-8 Apply by Jan-9-27 Agency UNDP Location Thimphu, Bhutan
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38891
+--------------------------------------------------
+[Organization] UN Women
+[Position] Job Title Analista Desenvolvedor(a) Backend (1 vaga) (Home Based) - [Open to internal and external applicants] Post level NPSA-8 Apply by Jan-14-27 Agency UNDP Location Brasilia, Brazil
+[Location] 
+[Deadline] 
+[Link] https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38887
+--------------------------------------------------
+[Organization] WFP
+[Position] Special Assistant to the Director
+[Location] Rome, Italy
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Rome-Italy/Special-Assistant-to-the-Director_JR129699
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Assistant (CP Payments) SSA5
+[Location] Aden, Yemen, The Republic Of
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Aden-Yemen-The-Republic-Of/Programme-Assistant--CP-Payments--SSA5_JR129702
+--------------------------------------------------
+[Organization] WFP
+[Position] Programme Policy Officer (Food Systems & Market Access)
+[Location] Dodoma, Tanzania, The United Rep.
+[Deadline] 
+[Link] https://wd3.myworkdaysite.com/job/Dodoma-Tanzania-The-United-Rep/Programme-Policy-Officer--Food-Systems---Market-Access-_JR129698
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Resource Mobilisation and Partnerships Specialist Maternal and Newborn Health
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/resource-mobilisation-and-partnerships-specialist-maternal-and-newborn-health
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Health Systems and Digital Innovation Analyst, National Individual Consultancy, Manila, Philippines
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/health-systems-and-digital-innovation-analyst-national-individual-consultancy-manila
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Re-Advertisement: Area Coordinator/Gender-Based Violence in Emergencies (GBViE), Herat, Afghanistan, P-4
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/re-advertisement-area-coordinatorgender-based-violence-emergencies-gbvie-herat-afghanistan-p-4
+--------------------------------------------------
+[Organization] UNFPA
+[Position] Programme Assistant, GS5, FTA, Lomé, Togo
+[Location] 
+[Deadline] 
+[Link] https://www.unfpa.org/jobs/programme-assistant-gs5-fta-lom%C3%A9-togo
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Policy Designer (Open to internal and external applicants), Thimphu
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798790443878
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Communications Intern, New York
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798783253012
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] INTERN – WATER AND SUSTAINABLE DEVELOPMENT, Santiago
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798783252587
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Archives and Legacy, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779740838
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Chambers, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779740589
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Chambers/Case Law Database, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779740322
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Counsel Support Section, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779740063
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Database and ERP Administration, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779739778
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - Detention Center, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779739359
+--------------------------------------------------
+[Organization] UNJobs Aggregator (HTML)
+[Position] Internship - External (Defence or Victims) Legal Teams, The Hague
+[Location] 
+[Deadline] 
+[Link] https://unjobs.org/vacancies/1798779739088
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Field Security Assistant (TJO) UN IIIM Syria- International, Impartial and Independent Mechanism Damascus GS-4, General Service - No need for Higher Education - Locally recruited position - Administrative support
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256252
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Social Media Intern - Kiswahili UN DGC - United Nations Department of Global Communications New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256251
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: INTERN – WATER AND SUSTAINABLE DEVELOPMENT UNECLAC - United Nations Economic Commission for Latin America and the Caribbean Remote | Santiago Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256247
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Communications Intern UNDPPA-DPO - United Nations Departments of Political and Peacebuilding Affairs and Peace Operations New York City Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256246
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Information Management Office - Migration Project ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256244
+--------------------------------------------------
+[Organization] Impactpool
+[Position] Job is closed: Internship - Chambers ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256243
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Legal Office ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256242
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Database and ERP Administration ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256241
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Chambers/Case Law Database ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256240
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Archives and Legacy ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256239
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Detention Center ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256238
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Counsel Support Section ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256237
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Human Resources - Talent Acquisition Team ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256236
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - External (Defence or Victims) Legal Teams ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256235
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - IT Service Assistant ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256234
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Finance Section ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256233
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Human Resources Section (Contracts Management) ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256232
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Human Resources - Performance Management and Staff Engagement ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256231
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Personnel Security and Investigations Office, Safety and Security Section ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256230
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Office of Public Counsel for the Defence ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256229
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Public Information and Outreach Section, Registry ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256228
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Library ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256227
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Victims and Witnesses Section - Analysis Unit ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256226
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Secretariat - Assembly of States Parties ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256225
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Visiting Professional - Chambers/Case Law Database ICC - International Criminal Court The Hague Volunteer
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256224
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Internship - Protocol, Events and Visits Unit, Registry ICC - International Criminal Court The Hague Internship - Internship
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256223
+--------------------------------------------------
+[Organization] Impactpool
+[Position] New job: Visiting Professional - Chambers ICC - International Criminal Court The Hague Volunteer
+[Location] 
+[Deadline] 
+[Link] https://www.impactpool.org/jobs/1256222
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Senior Manager, U.S. Federal Government Relations Advocacy
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52678-washington-dc-intuit-senior-manager-u-s-federal-government-relations-advocacy
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Project Management Specialis
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52677-mclean-virginia-booz-allen-hamilton-project-management-specialis
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Climate Policy Summer Intern
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52676-new-york-state-department-of-financial-services-climate-policy-summer-intern
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director, Business and Program Development
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52675-new-york-milken-institute-director-business-and-program-development
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Director of Development
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52674-quantico-virginia-marine-corps-university-foundation-director-of-development
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Administration and Projects Officer
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52673-brussels-belgium-world-organization-of-family-doctors-administration-and-projects-officer
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Part-Time Lecturer Pool - Political Science
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52672-san-luis-obispo-california-cal-poly-part-time-lecturer-pool-political-science
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] EU Governmental Affairs Intern
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52671-brussels-belgium-cisco-systems-eu-governmental-affairs-intern
+--------------------------------------------------
+[Organization] Globaljobs
+[Position] Senior Program Manager - ROHA (Rapid Response Outreach & Humanitarian Action)
+[Location] 
+[Deadline] 
+[Link] https://www.globaljobs.org/jobs/52670-kinshasa-congo-the-democratic-republic-of-villagereach-senior-program-manager-roha-rapid-response-outreach-humanitarian-action
+--------------------------------------------------
